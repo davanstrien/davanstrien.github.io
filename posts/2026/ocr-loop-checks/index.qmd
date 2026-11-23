@@ -41,7 +41,7 @@ def pages_at_cap(token_counts):
     return [i for i, n in enumerate(token_counts) if n == top]
 ```
 
-On 20 leaderboard runs, using the token counts the server reported, this found 768 of 768 pages that hit the limit, with no false flags. It needs at least two pages at the limit, and two normal pages that tie for longest would fool it. You don't need to know the limit. In those runs it was 4,096, 6,144, 8,000, 8,192, 8,744, 12,384 or 16,384, and two of those were the context size minus the prompt.
+On 20 leaderboard runs, using the token counts the server reported, this found 768 of 768 pages that hit the limit, with no false flags. With counts from re-tokenising the saved text instead (and the margin from the next section), it found 719 of 749, again with no false flags. It needs at least two pages at the limit, and two normal pages that tie for longest would fool it. You don't need to know the limit. In those runs it was 4,096, 6,144, 8,000, 8,192, 8,744, 12,384 or 16,384, and two of those were the context size minus the prompt.
 
 ## 2. If you know the limit, count tokens
 
@@ -58,7 +58,9 @@ def hit_token_cap(texts, model_id, max_tokens, margin=8):
     return [len(e.ids) >= max_tokens - margin for e in encs]
 ```
 
-Re-tokenising saved text doesn't give exactly the server's count, hence the margin. With an exact match I missed 9 of 84 looped pages for dots.ocr. With a margin of 8 I got 84 of 84, and 55 of 55 for OvisOCR2, with no false flags for either. For both models the longest normal page was at most half the limit. Tokenising 2,165 pages took about a third of a second on a laptop.
+Re-tokenising saved text doesn't give exactly the server's count, hence the margin. With an exact match I missed 9 of 84 looped pages for dots.ocr. With a margin of 8 I got 84 of 84, and 55 of 55 for OvisOCR2, with no false flags for either. For both models the longest normal page was at most half the limit. Across 19 runs it found 721 of 749 with no false flags. The misses are degenerate loops, such as one character repeated thousands of times, which re-tokenise to a different count than the model generated. Tokenising 2,165 pages took about a third of a second on a laptop.
+
+You do need the limit the run actually used. I tried looking limits up instead: for 70 OCR model repos on the Hub I collected every limit in the config files and model cards. No config file gave the limit a run used, the model cards gave it for 7 of 19 runs, and the small values in quick-start code (512, 1,024) produced false flags.
 
 ## 3. If you know nothing, compress the end
 
@@ -93,11 +95,9 @@ A looped page needs a retry or a different model. A cut-off page needs a higher 
 
 ## Not tested yet
 
-- The token-count check is tested on two models, and the margin depends on the output format. For dots.mocr's layout JSON with bounding boxes, on newspapers, 8 was far too tight and 64 worked much better.
-- The shared-maximum rule is tested with server-reported token counts, not re-tokenised text.
+- The margin for the token count depends on the output format. For dots.mocr's layout JSON with bounding boxes, on newspapers, 8 was far too tight and 64 worked much better.
 - Everything here is on raw model output, markup included. Cleaned text may behave differently.
 - The compression thresholds come from historical books. Tables and typescript produce more false flags.
 - Catching counting loops.
 
-<!-- TODO: link the token-limit table if the prototype is worth publishing -->
 <!-- TODO: figures — one looped page image + output; false-flag example (dot-leader index) -->
