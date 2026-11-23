@@ -1,0 +1,125 @@
+---
+title: "Three cheap checks for OCR output that got stuck in a loop"
+date: "2026-11-24"
+author: "Daniel van Strien"
+categories: [ocr, glam, huggingface]
+description: "VLM-based OCR models sometimes repeat themselves until they run out of tokens. Three small checks catch it without another model."
+draft: true
+---
+
+::: {.callout-note title="Work in progress"}
+These are working notes. The checks are tested on the data described below and not much further. I list what I haven't tested at the end. I'll add to this as I try them on more material.
+:::
+
+Here is OvisOCR2 reading a page from an 1880s Russian entomology journal:
+
+```
+The quick brown fox jumps over the lazy dog.
+
+The quick brown fox jumps over the lazy dog.
+
+The quick brown fox jumps over the lazy dog.
+...
+```
+
+It carries on like that until it runs out of output tokens.
+
+This is the characteristic failure of OCR models built on vision language models. The model starts repeating a line, a word or a table row, and keeps going until it hits its output token limit. On the [BHL OCR leaderboard](https://huggingface.co/spaces/finebooks/bhl-ocr-leaderboard), 19 of the 26 models do this on at least one of 2,165 pages, and the worst do it on more than 6% of them.
+
+If you call the model through an OpenAI-compatible API you get told: the response comes back with `finish_reason: "length"`. But plenty of the time you don't have that. You are using a vendor pipeline that doesn't return it, or a script that only saved the text, or someone else's OCR output from a dataset.
+
+So: given only the text, can you tell? Mostly yes, and you don't need a model to do it.
+
+## 1. In a batch, the limit shows itself
+
+If you have a batch of outputs from one run, count the tokens in each. Normal pages have all sorts of lengths. Looped pages all stop at exactly the same place, because they all ran into the same limit.
+
+So the rule is: if two or more pages share the highest token count, that count is the limit, and those pages hit it.
+
+```python
+from collections import Counter
+
+def pages_at_cap(token_counts):
+    """Indices of outputs that share the maximum token count with at least one other output."""
+    top = max(token_counts)
+    if Counter(token_counts)[top] < 2:
+        return []
+    return [i for i, n in enumerate(token_counts) if n == top]
+```
+
+On 20 runs from the leaderboard, using the token counts the server reported, this found 768 of 768 pages that hit the limit, with no false flags.
+
+You don't need to know what the limit was. That matters more than I expected: the limits in those 20 runs were 4,096, 6,144, 8,000, 8,192, 8,744, 12,384 and 16,384. Two of those aren't round numbers, because they came from the context size minus the prompt. The limit belongs to the run, not to the model.
+
+## 2. If you know the limit, count tokens
+
+For a single output, the spike trick can't work. If you know the `max_tokens` the run used, tokenise the text and compare.
+
+```python
+from tokenizers import Tokenizer
+
+def hit_token_cap(texts, model_id, max_tokens, margin=8):
+    """True where a saved output used (almost) the whole token budget."""
+    tok = Tokenizer.from_pretrained(model_id)
+    tok.no_truncation()  # some tokenizer files truncate by default
+    encs = tok.encode_batch_fast(texts, add_special_tokens=False)
+    return [len(e.ids) >= max_tokens - margin for e in encs]
+```
+
+The margin is there because re-tokenising saved text doesn't give exactly the count the server saw. With an exact match I missed 9 of 84 looped pages for dots.ocr. With a margin of 8 tokens I got 84 of 84, and 55 of 55 for OvisOCR2, with no false flags in either. The longest normal page was at most half the limit, so there is a lot of room.
+
+This is fast. Tokenising 2,165 pages took about a third of a second on a laptop.
+
+One thing to watch: for a model that outputs layout JSON with bounding boxes (dots.mocr on newspapers), a margin of 8 was far too tight and 64 worked much better.
+
+## 3. If you know nothing, compress the end
+
+A loop is repetitive, and repetitive text compresses well. You only need to look at the end of the output, because that is where a loop always is.
+
+```python
+import zlib
+
+def looks_looped(text, min_len=3000, tail=500, max_ratio=0.3):
+    """Flag OCR output that probably ended in a repetition loop."""
+    if len(text) < min_len:
+        return False
+    t = text[-tail:].encode()
+    return len(zlib.compress(t)) / len(t) < max_ratio
+```
+
+On the leaderboard data this catches 736 of 749 looped pages, with 51 false flags in about 40,000 normal pages. Those thresholds were picked on the same data, so treat that as the optimistic figure. Picking the thresholds on all models but one and testing on the one left out gives 99.6% of loops caught and 143 false flags.
+
+Looking only at the last 500 characters is what makes it work. Compressing the whole text catches fewer loops, because a page can be a correct transcription followed by a loop.
+
+On a second set (7,650 outputs from nine model configurations over books, an encyclopaedia and typescript) it found 392 of 412, with 75 false flags.
+
+What it gets wrong:
+
+- **Tables.** Padded tables and rows of empty cells compress well and get flagged. This is most of the false flags.
+- **Dot leaders.** Index and contents pages with long runs of dots.
+- **Counting loops.** Some loops count upwards (`779. S / 780. E / 781. S ...`). The numbers change on every pass, so the text doesn't compress enough.
+
+## Cut off is not the same as looped
+
+These checks answer two different questions.
+
+Counting tokens tells you the page was **cut off**. Compression tells you the page **ended in repetition**. On the leaderboard's book pages those were nearly the same thing, because the token limits were far above the length of a real page.
+
+They come apart when the limit is close to the length of real pages. On a set of historical newspapers run with a 16,384-token limit, 190 pages hit the limit, and fewer than half of them were loops. The rest were dense pages with more text than the limit allowed. The same happened with tables of numbers at a 4,096 limit.
+
+For deciding whether you can use a page, both answers mean "check this one". But they need different fixes: a looped page needs a retry or a different model, and a cut-off page needs a higher limit.
+
+## Can you rescue a looped page?
+
+I hoped you could cut the output at the first repetition and keep what came before. Mostly you can't. On looped pages with real text, the median amount of output before the loop starts is about 90 characters, against about 1,900 characters of text on the page. Only around one page in five has most of its text before the loop.
+
+## Not tested yet
+
+- The token-count check is tested on two models. The margin clearly depends on the output format.
+- The spike rule is tested with server-reported token counts, not with counts from re-tokenised text.
+- Everything here is on raw model output, markup included. Cleaned text may behave differently.
+- The compression thresholds come from historical books. Tables and typescript produce more false flags.
+- I haven't tried to catch counting loops.
+
+<!-- TODO: link the token-limit table if the prototype is worth publishing -->
+<!-- TODO: figures — one looped page image + output; false-flag example (dot-leader index) -->
