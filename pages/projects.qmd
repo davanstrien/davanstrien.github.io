@@ -1,13 +1,9 @@
 ---
 title: Selected work
-permalink: /projects/
+description-meta: "Selected projects, datasets, evaluation tools, and teaching materials on practical AI and cultural heritage collections."
+aliases:
+  - /projects/index.html
 toc: true
-header-includes: |
-  <style>
-  main.content h2 {
-    font-size: 1.4rem;
-  }
-  </style>
 ---
 
 A selection of projects, research and teaching that reflect how I work with AI, data and cultural collections.

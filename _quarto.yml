@@ -5,31 +5,64 @@ execute:
 website:
   title: "Daniel van Strien"
   site-url: https://danielvanstrien.xyz
-  description: "Daniel van Strien's blog"
+  description: "Machine Learning Librarian at Hugging Face. Writing about practical AI, small models, datasets, and cultural heritage collections."
   favicon: icons/favicon.ico
+  image: icons/social-card.png
   open-graph: true
   twitter-card: true
   navbar:
-    right:
-      - text: "AI Patterns for GLAM"
-        href: https://danielvanstrien.xyz/ai-patterns-for-glam/
+    background: light
+    left:
       - text: "About"
         href: about.qmd
       - text: "Selected work"
         href: pages/projects.qmd
       - text: "Slides"
         href: slides.qmd
+      - text: "AI Patterns for GLAM"
+        href: https://danielvanstrien.xyz/ai-patterns-for-glam/
+    right:
+      - icon: hf
+        aria-label: "Hugging Face"
+        href: https://huggingface.co/davanstrien
       - icon: github
-        text: GitHub
+        aria-label: "GitHub"
         href: https://github.com/davanstrien
-      - icon: twitter
-        href: https://twitter.com/vanstriendaniel
+      - icon: bluesky
+        aria-label: "Bluesky"
+        href: https://bsky.app/profile/danielvanstrien.bsky.social
+      - icon: twitter-x
+        aria-label: "X"
+        href: https://x.com/vanstriendaniel
+      - icon: linkedin
+        aria-label: "LinkedIn"
+        href: https://www.linkedin.com/in/danielvanstrien/
       - icon: rss
+        aria-label: "RSS feed"
+        href: index.xml
+  page-footer:
+    border: true
+    left: "Daniel van Strien"
+    right:
+      - text: "Hugging Face"
+        href: https://huggingface.co/davanstrien
+      - text: "GitHub"
+        href: https://github.com/davanstrien
+      - text: "Bluesky"
+        href: https://bsky.app/profile/danielvanstrien.bsky.social
+      - text: "X"
+        href: https://x.com/vanstriendaniel
+      - text: "LinkedIn"
+        href: https://www.linkedin.com/in/danielvanstrien/
+      - text: "RSS"
         href: index.xml
 format:
   html:
     theme: cosmo
     css: styles.css
+    code-copy: true
+    code-overflow: wrap
+    smooth-scroll: true
     include-in-header:
       - text: |
           <script defer src="https://cloud.umami.is/script.js" data-website-id="85cb27d6-dbf9-43d7-97d0-be4e6724de7a"></script>

@@ -1,0 +1,13 @@
+---
+title: "Page not found"
+toc: false
+---
+
+The page you requested could not be found (it may have moved or been renamed).
+
+You can use the search bar above, or try one of these:
+
+- [All posts](index.qmd)
+- [Selected work](pages/projects.qmd)
+- [Slides](slides.qmd)
+- [About](about.qmd)

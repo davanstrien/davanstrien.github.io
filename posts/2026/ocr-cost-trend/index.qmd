@@ -2,7 +2,7 @@
 title: "OCR with open models got about 5× cheaper in 18 months"
 date: "2026-11-18"
 author: "Daniel van Strien"
-categories: [ocr, glam, huggingface, benchmarks]
+categories: [ocr, glam, huggingface, evaluation]
 description: "I ran eight open OCR models from the last 18 months on the same 850 pages and the same GPU. The newest costs about a fifth of the oldest, and the model is only part of the reason."
 draft: false
 image: cost-trend.png
