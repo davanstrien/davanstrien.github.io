@@ -85,7 +85,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-82eaf411821afb1d0d9fbddc1b0635ef.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-34a19b7e30dbea67aed54d69a9435be4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -377,7 +377,7 @@ A, the name of several rivers in different...</code></pre>
 <section id="how-it-works-hf-jobs-uv" class="level2">
 <h2 class="anchored" data-anchor-id="how-it-works-hf-jobs-uv">How it works: HF Jobs + uv</h2>
 <p>Two tools make this practical:</p>
-<p><a href="https://huggingface.co/docs/hub/spaces-gpu-jobs"><strong>Hugging Face Jobs</strong></a> lets you run scripts on cloud GPUs directly from the command line. You don’t set up servers, build Docker images, or manage environments — you point it at a script and it handles the rest. When the job finishes (or crashes), the GPU shuts down and you stop paying.</p>
+<p><a href="https://huggingface.co/docs/hub/jobs"><strong>Hugging Face Jobs</strong></a> lets you run scripts on cloud GPUs directly from the command line. You don’t set up servers, build Docker images, or manage environments — you point it at a script and it handles the rest. When the job finishes (or crashes), the GPU shuts down and you stop paying.</p>
 <p><a href="https://docs.astral.sh/uv/"><strong>uv</strong></a> is a Python package manager that can run scripts with their dependencies declared inline (<a href="https://peps.python.org/pep-0723/">PEP 723</a>). This means the OCR scripts are entirely self-contained — all the dependencies are specified inside the script file itself, and uv installs them automatically.</p>
 <p>Together: one command spins up a GPU, installs everything, runs OCR, uploads results to the Hub, and shuts down. No setup on your end.</p>
 </section>
@@ -534,7 +534,7 @@ A, the name of several rivers in different...</code></pre>
 <li><strong>Example output</strong>: <a href="https://huggingface.co/datasets/davanstrien/enc-brit-glm-ocr-v2-full">davanstrien/enc-brit-glm-ocr-v2-full</a> — 2,724 pages of the 1771 Encyclopaedia Britannica</li>
 <li><strong>OCR scripts</strong>: <a href="https://huggingface.co/datasets/uv-scripts/ocr">uv-scripts/ocr</a></li>
 <li><strong>GLM-OCR model</strong>: <a href="https://huggingface.co/zai-org/GLM-OCR">zai-org/GLM-OCR</a></li>
-<li><strong>Hugging Face Jobs</strong>: <a href="https://huggingface.co/docs/hub/spaces-gpu-jobs">documentation</a></li>
+<li><strong>Hugging Face Jobs</strong>: <a href="https://huggingface.co/docs/hub/jobs">documentation</a></li>
 <li><strong>Hugging Face Datasets</strong>: <a href="https://huggingface.co/docs/datasets">documentation</a></li>
 <li><strong>uv</strong>: <a href="https://docs.astral.sh/uv/">docs.astral.sh/uv</a></li>
 </ul>
