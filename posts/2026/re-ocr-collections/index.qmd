@@ -88,7 +88,7 @@ I've been building tools to [benchmark OCR models](https://huggingface.co/datase
 
 Two tools make this practical:
 
-[**Hugging Face Jobs**](https://huggingface.co/docs/hub/spaces-gpu-jobs) lets you run scripts on cloud GPUs directly from the command line. You don't set up servers, build Docker images, or manage environments — you point it at a script and it handles the rest. When the job finishes (or crashes), the GPU shuts down and you stop paying.
+[**Hugging Face Jobs**](https://huggingface.co/docs/hub/jobs) lets you run scripts on cloud GPUs directly from the command line. You don't set up servers, build Docker images, or manage environments — you point it at a script and it handles the rest. When the job finishes (or crashes), the GPU shuts down and you stop paying.
 
 [**uv**](https://docs.astral.sh/uv/) is a Python package manager that can run scripts with their dependencies declared inline ([PEP 723](https://peps.python.org/pep-0723/)). This means the OCR scripts are entirely self-contained — all the dependencies are specified inside the script file itself, and uv installs them automatically.
 
@@ -216,6 +216,6 @@ If you'd find a **GUI tool**, a more step-by-step workflow, or anything else tha
 - **Example output**: [davanstrien/enc-brit-glm-ocr-v2-full](https://huggingface.co/datasets/davanstrien/enc-brit-glm-ocr-v2-full) — 2,724 pages of the 1771 Encyclopaedia Britannica
 - **OCR scripts**: [uv-scripts/ocr](https://huggingface.co/datasets/uv-scripts/ocr)
 - **GLM-OCR model**: [zai-org/GLM-OCR](https://huggingface.co/zai-org/GLM-OCR)
-- **Hugging Face Jobs**: [documentation](https://huggingface.co/docs/hub/spaces-gpu-jobs)
+- **Hugging Face Jobs**: [documentation](https://huggingface.co/docs/hub/jobs)
 - **Hugging Face Datasets**: [documentation](https://huggingface.co/docs/datasets)
 - **uv**: [docs.astral.sh/uv](https://docs.astral.sh/uv/)
