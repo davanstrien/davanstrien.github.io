@@ -85,7 +85,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-8d3ad9c781c51ccd60b292c95058b2c2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-82eaf411821afb1d0d9fbddc1b0635ef.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -113,6 +113,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     "search-label": "Search"
   }
 }</script>
+<style>html{ scroll-behavior: smooth; }</style>
 <script src="https://cdn.jsdelivr.net/npm/requirejs@2.3.6/require.min.js" integrity="sha384-c9c+LnTbwQ3aujuU7ULEPVvgLs+Fn6fJUvIGTsuu1ZcCf11fiEubah0ttpca4ntM sha384-6V1/AdqZRWk1KAlWbKBlGhN7VG4iE/yAZcO6NZPMF8od0vukrvr0tg4qY6NSrItx" crossorigin="anonymous"></script>
 
 <script type="application/javascript">define('jquery', [],function() {return window.jQuery;})</script>
@@ -133,7 +134,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -148,11 +149,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="https://danielvanstrien.xyz/ai-patterns-for-glam/"> 
-<span class="menu-text">AI Patterns for GLAM</span></a>
-  </li>  
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
     <a class="nav-link" href="../../../about.html"> 
 <span class="menu-text">About</span></a>
@@ -166,17 +163,38 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span class="menu-text">Slides</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="https://github.com/davanstrien"> <i class="bi bi-github" role="img">
-</i> 
-<span class="menu-text">GitHub</span></a>
+    <a class="nav-link" href="https://danielvanstrien.xyz/ai-patterns-for-glam/"> 
+<span class="menu-text">AI Patterns for GLAM</span></a>
   </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
-    <a class="nav-link" href="https://twitter.com/vanstriendaniel"> <i class="bi bi-twitter" role="img">
+    <a class="nav-link" href="https://huggingface.co/davanstrien"> <i class="bi bi-hf" role="img" aria-label="Hugging Face">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="../../../index.xml"> <i class="bi bi-rss" role="img">
+    <a class="nav-link" href="https://github.com/davanstrien"> <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://bsky.app/profile/danielvanstrien.bsky.social"> <i class="bi bi-bluesky" role="img" aria-label="Bluesky">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://x.com/vanstriendaniel"> <i class="bi bi-twitter-x" role="img" aria-label="X">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/danielvanstrien/"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="../../../index.xml"> <i class="bi bi-rss" role="img" aria-label="RSS feed">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
@@ -192,7 +210,32 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#full-stack-deep-learning-annotating-data" id="toc-full-stack-deep-learning-annotating-data" class="nav-link active" data-scroll-target="#full-stack-deep-learning-annotating-data">Full stack deep learning: annotating data</a></li>
+  <li><a href="#what-is-the-goal" id="toc-what-is-the-goal" class="nav-link" data-scroll-target="#what-is-the-goal">What is the goal?</a></li>
+  <li><a href="#a-more-mundane-challenge" id="toc-a-more-mundane-challenge" class="nav-link" data-scroll-target="#a-more-mundane-challenge">A more mundane challenge</a></li>
+  <li><a href="#create-a-new-dataset-on-the-hub" id="toc-create-a-new-dataset-on-the-hub" class="nav-link" data-scroll-target="#create-a-new-dataset-on-the-hub">Create a new dataset on the Hub</a>
+  <ul class="collapse">
+  <li><a href="#uploading-our-raw-data-to-the-hub" id="toc-uploading-our-raw-data-to-the-hub" class="nav-link" data-scroll-target="#uploading-our-raw-data-to-the-hub">Uploading our raw data to the hub</a></li>
+  </ul></li>
+  <li><a href="#loading-local-files-and-metadata" id="toc-loading-local-files-and-metadata" class="nav-link" data-scroll-target="#loading-local-files-and-metadata">Loading local files and metadata</a></li>
+  <li><a href="#annotating-using-label-studio" id="toc-annotating-using-label-studio" class="nav-link" data-scroll-target="#annotating-using-label-studio">Annotating using label studio</a>
+  <ul class="collapse">
+  <li><a href="#loading-annotations-into-label-studio" id="toc-loading-annotations-into-label-studio" class="nav-link" data-scroll-target="#loading-annotations-into-label-studio">Loading annotations into label studio</a></li>
+  <li><a href="#export-annotations" id="toc-export-annotations" class="nav-link" data-scroll-target="#export-annotations">Export annotations</a></li>
+  <li><a href="#load-annotations" id="toc-load-annotations" class="nav-link" data-scroll-target="#load-annotations">Load annotations</a></li>
+  <li><a href="#how-to-use-our-annotations" id="toc-how-to-use-our-annotations" class="nav-link" data-scroll-target="#how-to-use-our-annotations">How to use our annotations?</a></li>
+  </ul></li>
+  <li><a href="#what-next" id="toc-what-next" class="nav-link" data-scroll-target="#what-next">What next?</a></li>
+  <li><a href="#loading-the-dataset" id="toc-loading-the-dataset" class="nav-link" data-scroll-target="#loading-the-dataset">Loading the dataset</a></li>
+  <li><a href="#where-wont-this-work" id="toc-where-wont-this-work" class="nav-link" data-scroll-target="#where-wont-this-work">Where won’t this work?</a></li>
+  </ul>
+</nav>
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
@@ -1441,8 +1484,53 @@ Reusing dataset encyclopedia_britannica (/Users/dvanstrien/.cache/huggingface/da
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Daniel van Strien</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="https://huggingface.co/davanstrien">
+<p>Hugging Face</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://github.com/davanstrien">
+<p>GitHub</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://bsky.app/profile/danielvanstrien.bsky.social">
+<p>Bluesky</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://x.com/vanstriendaniel">
+<p>X</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://www.linkedin.com/in/danielvanstrien/">
+<p>LinkedIn</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="../../../index.xml">
+<p>RSS</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
 
 
 
 
+<script src="../../../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

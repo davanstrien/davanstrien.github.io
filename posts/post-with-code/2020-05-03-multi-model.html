@@ -85,7 +85,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-8d3ad9c781c51ccd60b292c95058b2c2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-82eaf411821afb1d0d9fbddc1b0635ef.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -113,6 +113,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     "search-label": "Search"
   }
 }</script>
+<style>html{ scroll-behavior: smooth; }</style>
 <script src="https://cdn.jsdelivr.net/npm/requirejs@2.3.6/require.min.js" integrity="sha384-c9c+LnTbwQ3aujuU7ULEPVvgLs+Fn6fJUvIGTsuu1ZcCf11fiEubah0ttpca4ntM sha384-6V1/AdqZRWk1KAlWbKBlGhN7VG4iE/yAZcO6NZPMF8od0vukrvr0tg4qY6NSrItx" crossorigin="anonymous"></script>
 
 <script type="application/javascript">define('jquery', [],function() {return window.jQuery;})</script>
@@ -124,13 +125,17 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link rel="stylesheet" href="../../styles.css">
 <meta property="og:title" content="Multi-model metadata generation – Daniel van Strien">
 <meta property="og:description" content="Experiment in combining text and tabular models to generate web archive metadata">
+<meta property="og:image" content="https://danielvanstrien.xyz/icons/social-card.png">
 <meta property="og:site_name" content="Daniel van Strien">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
 <meta name="twitter:title" content="Multi-model metadata generation – Daniel van Strien">
 <meta name="twitter:description" content="Experiment in combining text and tabular models to generate web archive metadata">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://danielvanstrien.xyz/icons/social-card.png">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -145,11 +150,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
-            <ul class="navbar-nav navbar-nav-scroll ms-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="https://danielvanstrien.xyz/ai-patterns-for-glam/"> 
-<span class="menu-text">AI Patterns for GLAM</span></a>
-  </li>  
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
     <a class="nav-link" href="../../about.html"> 
 <span class="menu-text">About</span></a>
@@ -163,17 +164,38 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span class="menu-text">Slides</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="https://github.com/davanstrien"> <i class="bi bi-github" role="img">
-</i> 
-<span class="menu-text">GitHub</span></a>
+    <a class="nav-link" href="https://danielvanstrien.xyz/ai-patterns-for-glam/"> 
+<span class="menu-text">AI Patterns for GLAM</span></a>
   </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
-    <a class="nav-link" href="https://twitter.com/vanstriendaniel"> <i class="bi bi-twitter" role="img">
+    <a class="nav-link" href="https://huggingface.co/davanstrien"> <i class="bi bi-hf" role="img" aria-label="Hugging Face">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="../../index.xml"> <i class="bi bi-rss" role="img">
+    <a class="nav-link" href="https://github.com/davanstrien"> <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://bsky.app/profile/danielvanstrien.bsky.social"> <i class="bi bi-bluesky" role="img" aria-label="Bluesky">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://x.com/vanstriendaniel"> <i class="bi bi-twitter-x" role="img" aria-label="X">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/danielvanstrien/"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="../../index.xml"> <i class="bi bi-rss" role="img" aria-label="RSS feed">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
@@ -189,7 +211,37 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#learning-from-multiple-input-types" id="toc-learning-from-multiple-input-types" class="nav-link active" data-scroll-target="#learning-from-multiple-input-types">Learning from multiple input types</a>
+  <ul class="collapse">
+  <li><a href="#looking-at-the-data" id="toc-looking-at-the-data" class="nav-link" data-scroll-target="#looking-at-the-data">Looking at the data</a>
+  <ul class="collapse">
+  <li><a href="#unique-primary-categories" id="toc-unique-primary-categories" class="nav-link" data-scroll-target="#unique-primary-categories">Unique primary categories</a></li>
+  <li><a href="#unique-secondary-categories" id="toc-unique-secondary-categories" class="nav-link" data-scroll-target="#unique-secondary-categories">Unique secondary categories</a></li>
+  </ul></li>
+  </ul></li>
+  <li><a href="#multi-input-model" id="toc-multi-input-model" class="nav-link" data-scroll-target="#multi-input-model">Multi-input model</a>
+  <ul class="collapse">
+  <li><a href="#tabular-model" id="toc-tabular-model" class="nav-link" data-scroll-target="#tabular-model">Tabular model</a></li>
+  <li><a href="#how-does-this-tabular-model-do" id="toc-how-does-this-tabular-model-do" class="nav-link" data-scroll-target="#how-does-this-tabular-model-do">How does this tabular model do?</a></li>
+  <li><a href="#how-well-does-a-text-model-do" id="toc-how-well-does-a-text-model-do" class="nav-link" data-scroll-target="#how-well-does-a-text-model-do">How well does a text model do?</a>
+  <ul class="collapse">
+  <li><a href="#sentencepiece-tokenization" id="toc-sentencepiece-tokenization" class="nav-link" data-scroll-target="#sentencepiece-tokenization">SentencePiece tokenization</a></li>
+  <li><a href="#using-the-url-as-text-input" id="toc-using-the-url-as-text-input" class="nav-link" data-scroll-target="#using-the-url-as-text-input">Using the URL as text input</a></li>
+  </ul></li>
+  </ul></li>
+  <li><a href="#combining-inputs" id="toc-combining-inputs" class="nav-link" data-scroll-target="#combining-inputs">Combining inputs</a>
+  <ul class="collapse">
+  <li><a href="#how-does-this-combined-model-do" id="toc-how-does-this-combined-model-do" class="nav-link" data-scroll-target="#how-does-this-combined-model-do">How does this combined model do? 🤷‍♂️</a></li>
+  </ul></li>
+  <li><a href="#tldr" id="toc-tldr" class="nav-link" data-scroll-target="#tldr">tl;dr</a></li>
+  </ul>
+</nav>
+    </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
@@ -1059,8 +1111,53 @@ For each site, extract a set of keywords that summarise the site, via the full-t
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Daniel van Strien</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="https://huggingface.co/davanstrien">
+<p>Hugging Face</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://github.com/davanstrien">
+<p>GitHub</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://bsky.app/profile/danielvanstrien.bsky.social">
+<p>Bluesky</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://x.com/vanstriendaniel">
+<p>X</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://www.linkedin.com/in/danielvanstrien/">
+<p>LinkedIn</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="../../index.xml">
+<p>RSS</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
 
 
 
 
+<script src="../../site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>
