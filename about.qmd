@@ -1,21 +1,27 @@
 ---
-title: "About Me"
-icon: icons/hf-logo.png
+title: "About"
+description-meta: "Machine Learning Librarian at Hugging Face working on practical AI, datasets, small models, and cultural heritage collections."
 about:
   template: solana
   links:
-    - icon: twitter
-      text: Twitter
-      href: https://twitter.com/vanstriendaniel
-    - icon: linkedin
-      text: LinkedIn
-      href: https://uk.linkedin.com/in/danielvanstrien
-    - icon: mastodon
-      text: Mastodon
-      href: https://elk.zone/sigmoid.social/@danielvanstrien
+    - icon: hf
+      text: Hugging Face
+      href: https://huggingface.co/davanstrien
     - icon: github
       text: GitHub
       href: https://github.com/davanstrien
+    - icon: bluesky
+      text: Bluesky
+      href: https://bsky.app/profile/danielvanstrien.bsky.social
+    - icon: twitter-x
+      text: X
+      href: https://x.com/vanstriendaniel
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/danielvanstrien/
+    - icon: mastodon
+      text: Mastodon
+      href: https://sigmoid.social/@danielvanstrien
 ---
 
 Hi, I’m Daniel van Strien, a Machine Learning Librarian at [Hugging Face](https://huggingface.co/).

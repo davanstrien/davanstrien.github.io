@@ -1,0 +1,9 @@
+# Shared defaults for blog posts
+# Controlled tag vocabulary (15 tags):
+#   agents, computer-vision, data-engineering, datasets, evaluation,
+#   fine-tuning, fineweb, glam, hf-jobs, huggingface, ocr, polars,
+#   structured-extraction, synthetic-data, vllm
+toc: true
+toc-depth: 3
+toc-title: "On this page"
+title-block-banner: false

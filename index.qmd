@@ -1,15 +1,30 @@
 ---
-title: "Posts"
+pagetitle: "Daniel van Strien"
+description-meta: "Machine Learning Librarian at Hugging Face. Practical AI, small models, datasets, and cultural heritage collections."
+image: icons/social-card.png
 listing:
+  id: posts-listing
   contents: posts
   sort: "date desc"
   type: default
   categories: true
   sort-ui: false
   filter-ui: false
-  feed: true
+  fields: [image, date, title, description, categories, reading-time]
+  feed:
+    type: partial
+    items: 20
 page-layout: full
-title-block-banner: true
+title-block-banner: false
 ---
 
+::: {.home-intro}
+# Daniel van Strien
 
+Machine Learning Librarian at [Hugging Face](https://huggingface.co/). I write about practical AI, small task-specific models, datasets, and working with cultural heritage collections.
+:::
+
+## Writing
+
+::: {#posts-listing}
+:::

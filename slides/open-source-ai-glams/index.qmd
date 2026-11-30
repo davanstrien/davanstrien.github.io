@@ -5,6 +5,8 @@ description: "An introduction to open source AI for galleries, libraries, archiv
 author: "Daniel van Strien"
 institute: "Hugging Face"
 date: "2025-12-03"
+aliases:
+  - /slides/open-source-ai-glams.html
 format:
   revealjs:
     theme: serif
