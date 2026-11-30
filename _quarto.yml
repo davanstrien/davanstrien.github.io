@@ -11,7 +11,6 @@ website:
   open-graph: true
   twitter-card: true
   navbar:
-    background: light
     left:
       - text: "About"
         href: about.qmd
@@ -58,7 +57,10 @@ website:
         href: index.xml
 format:
   html:
-    theme: cosmo
+    respect-user-color-scheme: true
+    theme:
+      light: [cosmo, theme-light.scss]
+      dark: [darkly, theme-dark.scss]
     css: styles.css
     code-copy: true
     code-overflow: wrap

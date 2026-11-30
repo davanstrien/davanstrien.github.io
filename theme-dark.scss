@@ -1,0 +1,72 @@
+/*-- scss:defaults --*/
+
+$body-bg: #13161b;
+$body-color: #e2e7ee;
+$link-color: #6cb4ee;
+$link-hover-color: #97ccf6;
+$border-color: #29303b;
+$code-bg: #1b2028;
+$code-color: #e2e7ee;
+$navbar-bg: #13161b;
+$navbar-fg: #a7b1be;
+$navbar-hl: #f0f3f7;
+$footer-bg: #13161b;
+$footer-fg: #a7b1be;
+$font-family-sans-serif: "Source Sans Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+/*-- scss:rules --*/
+
+body.quarto-dark {
+  --site-bg: #13161b;
+  --site-surface: #1b2028;
+  --site-surface-hover: #242b35;
+  --site-text: #e2e7ee;
+  --site-heading: #f0f3f7;
+  --site-muted: #a7b1be;
+  --site-border: #29303b;
+  --site-accent: #6cb4ee;
+  --site-accent-hover: #97ccf6;
+}
+
+/* Keep light-designed charts and diagram SVGs crisp and legible in dark mode */
+body.quarto-dark .ocf-chart {
+  background: #f5f6f4;
+  padding: 0.75rem 0.9rem;
+  border-radius: 6px;
+  border: 1px solid var(--site-border);
+  margin-top: 0.4rem;
+}
+
+body.quarto-dark main.content img[src$=".svg"] {
+  background: #f5f6f4;
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid var(--site-border);
+}
+
+body.quarto-dark div.quarto-post .thumbnail img {
+  filter: brightness(0.93);
+}
+
+body.quarto-dark .ocf-legend,
+body.quarto-dark .ocf-panel-title,
+body.quarto-dark .ocf-notes,
+body.quarto-dark .ocf-calc-lab,
+body.quarto-dark .ocf-video figcaption {
+  color: var(--site-muted) !important;
+}
+
+body.quarto-dark .callout {
+  background-color: var(--site-surface);
+  border-color: var(--site-border);
+}
+
+body.quarto-dark table {
+  color: var(--site-text);
+  border-color: var(--site-border);
+}
+
+body.quarto-dark table th,
+body.quarto-dark table td {
+  border-color: var(--site-border);
+}
