@@ -1,47 +1,143 @@
 ---
-title: Selected work
-description-meta: "Selected projects, datasets, evaluation tools, and teaching materials on practical AI and cultural heritage collections."
+title: "Selected work"
+description-meta: "Selected projects, models, datasets, Spaces, tools, and teaching materials on practical AI and cultural heritage collections."
 aliases:
   - /projects/index.html
+page-layout: full
 toc: true
+listing:
+  - id: tools-cards
+    contents: selected-work.yml
+    template: selected-work-cards.ejs
+    include:
+      section: tools
+  - id: ocr-cards
+    contents: selected-work.yml
+    template: selected-work-cards.ejs
+    include:
+      section: ocr
+  - id: glam-cards
+    contents: selected-work.yml
+    template: selected-work-cards.ejs
+    include:
+      section: glam
+  - id: curation-cards
+    contents: selected-work.yml
+    template: selected-work-cards.ejs
+    include:
+      section: curation
 ---
 
-A selection of projects, research and teaching that reflect how I work with AI, data and cultural collections.
+```{=html}
+<style>
+.sw-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin: 0.9rem 0 1.85rem;
+}
+@media (max-width: 760px) {
+  .sw-card-grid { grid-template-columns: 1fr; }
+}
+.sw-card {
+  min-width: 0;
+  background: var(--site-surface);
+  border: 1px solid var(--site-border);
+  border-radius: 7px;
+  padding: 0.95rem 1.05rem;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.15s ease;
+}
+.sw-card:hover {
+  border-color: var(--site-accent);
+}
+.sw-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.35rem 0.5rem;
+  margin-bottom: 0.3rem;
+  min-width: 0;
+}
+.sw-card-title {
+  font-weight: 650;
+  font-size: 0.96rem;
+  color: var(--site-heading, var(--site-text));
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.sw-card-title:hover {
+  color: var(--site-accent);
+}
+.sw-card-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  font-size: 0.7rem;
+  padding: 0.06rem 0.44rem;
+  border-radius: 4px;
+  border: 1px solid var(--site-border);
+  background: var(--site-bg, #ffffff);
+  color: var(--site-muted);
+  white-space: nowrap;
+}
+.sw-card-badge i {
+  font-size: 0.72rem;
+  opacity: 0.85;
+}
+.sw-card-desc {
+  font-size: 0.87rem;
+  color: var(--site-muted);
+  line-height: 1.5;
+  margin: 0;
+}
+.sw-card-links {
+  margin-top: auto;
+  padding-top: 0.55rem;
+  font-size: 0.81rem;
+  color: var(--site-muted);
+}
+</style>
+```
+
+A selection of models, datasets, Spaces, tools, and teaching that reflect how I work with practical AI, data, and cultural collections. Everything else lives on my [Hugging Face profile](https://huggingface.co/davanstrien) and [GitHub](https://github.com/davanstrien).
 
 ## Making AI tools easier to use
 
-I build tools and workflows that help people—and AI agents—work with models, datasets and compute.
+I build tools, libraries, and documentation that help people—and AI agents—work with models, datasets, and compute on [Hugging Face Jobs](https://huggingface.co/docs/hub/jobs) and Storage Buckets, including the [DataTrove Jobs executor](https://github.com/huggingface/datatrove/pull/497), [bucketbag](https://github.com/davanstrien/bucketbag), and contributions to the `huggingface_hub` CLI and Hub docs.
 
-My [UV scripts](https://huggingface.co/uv-scripts) provide self-contained recipes for tasks such as training classifiers, evaluating models and processing data. They run locally or on [Hugging Face Jobs](https://huggingface.co/docs/hub/jobs-overview), making it easier to move from an experiment to a repeatable workflow.
+::: {#tools-cards}
+:::
 
-I also contribute to Hugging Face’s command-line tools and documentation, including improvements to running Jobs, inspecting logs and understanding what to do next. My [DataTrove Jobs executor](https://github.com/huggingface/datatrove/pull/497) connects data-processing pipelines to the same infrastructure.
+## Document triage, OCR & evaluation
 
-## Opening cultural collections to new uses
+A recurring question in my work is whether a model or dataset is actually useful for the task someone needs to do—from my earlier research on [how OCR quality affects downstream NLP tasks](https://www.turing.ac.uk/news/publications/assessing-impact-ocr-quality-downstream-nlp-tasks) and [Datasheets for Digital Cultural Heritage Datasets](https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.124) to small routing models and collection-specific benchmarks.
 
-I’m excited by what happens when people can build on openly shared data—often years later, in ways its publishers hadn’t anticipated.
+::: {#ocr-cards}
+:::
 
-I started [BigLAM](https://huggingface.co/biglam) in 2022 to help make library, archive and museum collections easier to discover and use for machine learning. British Library book text I shared then later became [training data for a Victorian-language chatbot](https://www.linkedin.com/posts/danielvanstrien_you-never-know-what-data-will-be-used-for-activity-7444331246907850752-BEwk).
+## Cultural heritage & small GLAM models
 
-This work goes beyond putting files online. Recent projects include making over a million [British Library book images](https://huggingface.co/datasets/biglam/british-library-book-images) searchable and using small models to identify and extract illustrations from [digitised Encyclopaedia Britannica volumes](https://huggingface.co/datasets/biglam/britannica-illustrated-pages). I share the resulting datasets, models and tools so others can explore the collections and build on the work.
+I started [BigLAM](https://huggingface.co/biglam) in 2022 to make library, archive, and museum collections easier to discover and reuse—sometimes years later in unexpected ways, like British Library book text becoming [training data for a Victorian-language chatbot](https://www.linkedin.com/posts/danielvanstrien_you-never-know-what-data-will-be-used-for-activity-7444331246907850752-BEwk). With William Mattingly, I also co-maintain [Small Models for GLAM](https://huggingface.co/small-models-for-glam) for reusable, task-specific models.
 
-Through [Small Models for GLAM](https://huggingface.co/small-models-for-glam), which I co-maintain with William Mattingly, I’m extending this approach to reusable, task-specific models for cultural collections.
+::: {#glam-cards}
+:::
 
-## Understanding what makes models and data useful
+## Community datasets & curation
 
-A recurring question in my work is whether a model or dataset is useful for the task someone actually needs to do.
+Beyond cultural heritage, I contributed to BigScience’s collaborative data work on [ROOTS](https://arxiv.org/abs/2303.03915) and [BLOOM](https://arxiv.org/abs/2211.05100), co-led [Data is Better Together](https://huggingface.co/blog/dibt), and build small classifiers and distilled datasets for curating large collections (such as [FinePDFs curation](../posts/2026/agents-data-curation/) and [DataTrove distillation](../posts/2026/distilling-qwen38-datatrove-jobs/)).
 
-My research on [the impact of OCR quality on downstream NLP tasks](https://www.turing.ac.uk/news/publications/assessing-impact-ocr-quality-downstream-nlp-tasks) examined how recognition errors affect subsequent analysis. Today, I develop [OCR Bench](https://github.com/davanstrien/ocr-bench) for collection-specific comparisons using model judges and human review. Through [FineBooks](https://huggingface.co/finebooks), I also work on the [BHL OCR leaderboard](https://huggingface.co/spaces/finebooks/bhl-ocr-leaderboard), evaluating open models against expert transcriptions of historical books. Our [write-up](https://huggingface.co/blog/finebooks/historical-books-ocr-leaderboard) explains the methods, findings and limitations.
+::: {#curation-cards}
+:::
 
-I also co-authored [Datasheets for Digital Cultural Heritage Datasets](https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.124), helping document the context and limitations that matter when reusing collections.
+## Teaching, writing & research
 
-Beyond cultural heritage, I contributed to BigScience’s collaborative data work for [ROOTS](https://arxiv.org/abs/2303.03915) and [BLOOM](https://arxiv.org/abs/2211.05100). My work on [Data is Better Together](https://huggingface.co/blog/dibt) and [FineWeb-C](https://huggingface.co/blog/davanstrien/fineweb-c) explores community participation in annotating and improving multilingual datasets.
+I write practical guides and teaching materials to help information professionals and researchers apply machine learning to their own collections:
 
-## Sharing practical methods
-
-I write teaching materials that help people apply machine learning to their own questions and collections.
-
-These include the co-authored [Computer Vision for the Humanities](https://programminghistorian.org/en/lessons/computer-vision-deep-learning-pt1) lessons for *The Programming Historian* and [An Introduction to AI for GLAM](https://proceedings.mlr.press/v170/strien22a.html).
-
-The co-authored [Flyswot book](https://flyswot.github.io/book/) documents how we built a machine-learning pipeline to identify mislabelled manuscript pages as part of a library workflow.
-
-I’m also writing [AI Design Patterns for Information Professionals](https://danielvanstrien.xyz/ai-patterns-for-glam/), a book in progress connecting practical techniques with decisions about data, evaluation and use.
+- **[AI Design Patterns for Information Professionals](https://danielvanstrien.xyz/ai-patterns-for-glam/)** — a book in progress connecting practical techniques with decisions about data, evaluation, and use.
+- **[Computer Vision for the Humanities](https://programminghistorian.org/en/lessons/computer-vision-deep-learning-pt1)** — co-authored peer-reviewed lessons for *The Programming Historian*, alongside [An Introduction to AI for GLAM](https://proceedings.mlr.press/v170/strien22a.html).
+- **[The Flyswot book](https://flyswot.github.io/book/)** — co-authored case study on building a machine-learning pipeline to identify mislabelled manuscript pages in a library workflow.
+- **[Slides](../slides.qmd)** — decks from recent talks and workshops for libraries, archives, and digital humanities communities.

@@ -1,0 +1,16 @@
+```{=html}
+<div class="sw-card-grid">
+<% for (const item of items) { %>
+  <article class="sw-card">
+    <div class="sw-card-top">
+      <a class="sw-card-title" href="<%- item.path %>"><%= item.title %></a>
+      <% if (item.kind) { %><span class="sw-card-badge"><% if (item.icon) { %><i class="bi <%- item.icon %>" aria-hidden="true"></i><% } %><%= item.kind %></span><% } %>
+    </div>
+    <p class="sw-card-desc"><%= item.description %></p>
+    <% if (item.links && item.links.length) { %>
+    <div class="sw-card-links"><% item.links.forEach((link, idx) => { %><% if (idx > 0) { %> · <% } %><a href="<%- link.href %>"><%= link.label %></a><% }); %></div>
+    <% } %>
+  </article>
+<% } %>
+</div>
+```

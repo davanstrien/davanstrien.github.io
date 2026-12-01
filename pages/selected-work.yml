@@ -1,0 +1,142 @@
+# Curated artefacts for Selected work (pages/projects.qmd).
+# Rendered by pages/selected-work-cards.ejs into 2-column card grids per section.
+# Keep `links` strictly for secondary links (do not repeat the main `path`).
+# Valid `icon` values: any Bootstrap Icon class already bundled by Quarto (e.g. bi-cpu, bi-database, bi-window, bi-code-slash).
+
+# --- Making AI tools easier to use ---
+- section: tools
+  title: "uv-scripts"
+  path: https://huggingface.co/uv-scripts
+  kind: "code · space"
+  icon: bi-code-slash
+  description: "Self-contained PEP 723 scripts for OCR, classification, embeddings, and vision on Hugging Face Jobs."
+  links:
+    - label: "GitHub"
+      href: https://github.com/davanstrien/uv-scripts
+    - label: "OCR scripts"
+      href: https://huggingface.co/datasets/uv-scripts/ocr
+    - label: "Run on Jobs"
+      href: https://huggingface.co/spaces/uv-scripts/run-on-jobs
+
+- section: tools
+  title: "saturate"
+  path: https://github.com/davanstrien/saturate
+  kind: "code"
+  icon: bi-code-slash
+  description: "Adaptive-concurrency batch inference client with resumable Hugging Face dataset and Bucket sinks."
+
+# --- Document triage, OCR & evaluation ---
+- section: ocr
+  title: "ocr-decision-0.8b"
+  path: https://huggingface.co/davanstrien/ocr-decision-0.8b
+  kind: "model"
+  icon: bi-cpu
+  description: "Small 0.8B decision model for routing PDF pages between embedded text extraction and OCR."
+
+- section: ocr
+  title: "page-script-id"
+  path: https://huggingface.co/davanstrien/page-script-id
+  kind: "model · space"
+  icon: bi-cpu
+  description: "Fast CPU/ONNX page-level writing-script classifier (with higher-accuracy HGNet variant)."
+  links:
+    - label: "HGNet variant"
+      href: https://huggingface.co/davanstrien/page-script-id-hgnet
+    - label: "Live demo"
+      href: https://huggingface.co/spaces/davanstrien/page-script-id-demo
+
+- section: ocr
+  title: "ocr-bench"
+  path: https://github.com/davanstrien/ocr-bench
+  kind: "code"
+  icon: bi-code-slash
+  description: "Build collection-specific OCR leaderboards on HF Jobs using VLM judges and human review."
+  links:
+    - label: "Benchmarking old scans"
+      href: ../posts/2026/ocr-old-scans/
+
+- section: ocr
+  title: "BHL OCR Leaderboard"
+  path: https://huggingface.co/spaces/finebooks/bhl-ocr-leaderboard
+  kind: "space · code"
+  icon: bi-window
+  description: "Reference-based evaluation of open OCR models against expert transcriptions of historical books."
+  links:
+    - label: "Write-up"
+      href: https://huggingface.co/blog/finebooks/historical-books-ocr-leaderboard
+    - label: "OCR Time Machine"
+      href: https://huggingface.co/spaces/davanstrien/ocr-time-machine
+    - label: "Eval repo"
+      href: https://github.com/finebooks/bhl-ocr-eval
+
+# --- Cultural heritage & small GLAM models ---
+- section: glam
+  title: "biglam/britannica-illustrated-pages"
+  path: https://huggingface.co/datasets/biglam/britannica-illustrated-pages
+  kind: "dataset"
+  icon: bi-database
+  description: "Illustrated pages, segmentation masks, and captions from historic Encyclopaedia Britannica editions."
+  links:
+    - label: "Illustration detector"
+      href: https://huggingface.co/small-models-for-glam/historical-illustration-detector
+
+- section: glam
+  title: "biglam/british-library-book-images"
+  path: https://huggingface.co/datasets/biglam/british-library-book-images
+  kind: "dataset"
+  icon: bi-database
+  description: "Over a million public-domain British Library book illustrations enriched with embeddings for search."
+  links:
+    - label: "BL books text"
+      href: https://huggingface.co/datasets/biglam/blbooks-parquet
+
+- section: glam
+  title: "Small Models for GLAM"
+  path: https://huggingface.co/small-models-for-glam
+  kind: "models"
+  icon: bi-cpu
+  description: "Reusable, task-specific models for catalogue cards, Iconclass tagging, illustrations, and Kraken OCR."
+  links:
+    - label: "Card extractor"
+      href: https://huggingface.co/small-models-for-glam/index-card-extractor-4b-v0.1
+    - label: "Iconclass VLM"
+      href: https://huggingface.co/small-models-for-glam/iconclass-vlm
+    - label: "Kraken OCR"
+      href: https://huggingface.co/small-models-for-glam/kraken-ppocrv6-medium
+    - label: "Post"
+      href: ../posts/2026/structured-records-from-cards/
+
+- section: glam
+  title: "Apollo 11 Transcript Search"
+  path: https://huggingface.co/spaces/davanstrien/apollo-11-search
+  kind: "space"
+  icon: bi-window
+  description: "Keyword and semantic search over historical mission transcripts running on free CPU."
+  links:
+    - label: "BigLAM org"
+      href: https://huggingface.co/biglam
+    - label: "flyswot"
+      href: https://github.com/davanstrien/flyswot
+
+# --- Community datasets & curation ---
+- section: curation
+  title: "data-is-better-together/fineweb-c"
+  path: https://huggingface.co/datasets/data-is-better-together/fineweb-c
+  kind: "dataset"
+  icon: bi-database
+  description: "Community-annotated multilingual educational-quality labels across web documents."
+  links:
+    - label: "Write-up"
+      href: https://huggingface.co/blog/davanstrien/fineweb-c
+    - label: "10k prompts ranked"
+      href: https://huggingface.co/datasets/data-is-better-together/10k_prompts_ranked
+
+- section: curation
+  title: "librarian-bots/arxiv-metadata-snapshot"
+  path: https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot
+  kind: "dataset"
+  icon: bi-database
+  description: "Continuously updated Parquet mirror of arXiv paper metadata."
+  links:
+    - label: "Librarian Bots org"
+      href: https://huggingface.co/librarian-bots
