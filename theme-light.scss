@@ -1,0 +1,29 @@
+/*-- scss:defaults --*/
+
+$body-bg: #ffffff;
+$body-color: #1c2128;
+$link-color: #1d5fa7;
+$link-hover-color: #134175;
+$border-color: #e6e9ed;
+$code-bg: #f6f8fa;
+$code-color: #24292f;
+$navbar-bg: #ffffff;
+$navbar-fg: #57606a;
+$navbar-hl: #1c2128;
+$footer-bg: #ffffff;
+$footer-fg: #57606a;
+
+/*-- scss:rules --*/
+
+:root,
+body.quarto-light {
+  --site-bg: #ffffff;
+  --site-surface: #f6f8fa;
+  --site-surface-hover: #eef1f4;
+  --site-text: #1c2128;
+  --site-heading: #1c2128;
+  --site-muted: #57606a;
+  --site-border: #e6e9ed;
+  --site-accent: #1d5fa7;
+  --site-accent-hover: #134175;
+}

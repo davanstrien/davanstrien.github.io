@@ -1,21 +1,13 @@
-/* Editorial light refresh layered cleanly over Quarto Cosmo */
-
-:root {
-  --site-text: #1c2128;
-  --site-muted: #57606a;
-  --site-border: #e6e9ed;
-  --site-surface: #f6f8fa;
-  --site-accent: #1d5fa7;
-  --site-accent-hover: #134175;
-}
+/* Modest editorial light + dark styles layered cleanly over Quarto */
 
 html,
 body {
   overflow-x: clip;
+  background-color: var(--site-bg);
+  color: var(--site-text);
 }
 
 body {
-  color: var(--site-text);
   font-feature-settings: "kern" 1, "liga" 1;
   -webkit-font-smoothing: antialiased;
 }
@@ -54,9 +46,9 @@ a:hover {
   color: var(--site-accent-hover);
 }
 
-/* Clean light navbar */
+/* Adaptive navbar */
 .navbar {
-  background-color: #ffffff !important;
+  background-color: var(--site-bg) !important;
   border-bottom: 1px solid var(--site-border);
   padding-top: 0.65rem;
   padding-bottom: 0.65rem;
@@ -65,26 +57,29 @@ a:hover {
 .navbar-brand {
   font-weight: 700;
   letter-spacing: -0.02em;
-  color: var(--site-text) !important;
+  color: var(--site-heading) !important;
 }
 
-.navbar .nav-link {
+.navbar .nav-link,
+.navbar .quarto-color-scheme-toggle,
+.navbar #quarto-search .aa-DetachedSearchButton {
   color: var(--site-muted) !important;
   font-size: 0.94rem;
   font-weight: 500;
 }
 
 .navbar .nav-link:hover,
-.navbar .nav-link.active {
-  color: var(--site-text) !important;
+.navbar .nav-link.active,
+.navbar .quarto-color-scheme-toggle:hover {
+  color: var(--site-heading) !important;
 }
 
 .navbar .navbar-nav.ms-auto .nav-link {
-  padding-left: 0.5rem;
-  padding-right: 0.5rem;
+  padding-left: 0.45rem;
+  padding-right: 0.45rem;
 }
 
-/* Homepage intro block (full-width divider aligned with post listing) */
+/* Homepage intro block */
 .home-intro {
   padding: 1.75rem 0 1.5rem;
   margin-bottom: 1.5rem;
@@ -95,6 +90,7 @@ a:hover {
   font-size: 2.1rem;
   font-weight: 700;
   letter-spacing: -0.025em;
+  color: var(--site-heading);
   margin-top: 0;
   margin-bottom: 0.65rem;
   border-bottom: none;
@@ -102,9 +98,9 @@ a:hover {
 
 .home-intro p {
   max-width: 44rem;
-  font-size: 1.08rem;
+  font-size: 1.06rem;
   line-height: 1.62;
-  color: #323942;
+  color: var(--site-muted);
   margin-bottom: 0;
 }
 
@@ -118,20 +114,23 @@ main.content h1,
 .quarto-title h1.title {
   letter-spacing: -0.02em;
   font-weight: 700;
+  color: var(--site-heading);
 }
 
 main.content h2 {
   font-size: 1.42rem;
   font-weight: 650;
   letter-spacing: -0.015em;
+  color: var(--site-heading);
   margin-top: 2.1rem;
   margin-bottom: 0.75rem;
   border-bottom: none;
 }
 
 main.content h3 {
-  font-size: 1.16rem;
+  font-size: 1.15rem;
   font-weight: 600;
+  color: var(--site-heading);
   margin-top: 1.6rem;
 }
 
@@ -151,11 +150,11 @@ main.content h3 {
 }
 
 #title-block-header .quarto-categories .quarto-category {
-  border-radius: 999px !important;
-  font-size: 0.74rem !important;
-  padding: 0.14rem 0.6rem !important;
+  border-radius: 4px !important;
+  font-size: 0.75rem !important;
+  padding: 0.1rem 0.5rem !important;
   background-color: var(--site-surface) !important;
-  border: 1px solid var(--site-border) !important;
+  border: none !important;
   color: var(--site-muted) !important;
   text-transform: none !important;
   opacity: 1 !important;
@@ -178,7 +177,7 @@ div.quarto-post .listing-title {
 }
 
 div.quarto-post .listing-title a {
-  color: var(--site-text);
+  color: var(--site-heading);
   text-decoration: none;
 }
 
@@ -198,20 +197,25 @@ div.quarto-post .thumbnail img {
   object-fit: cover;
 }
 
-/* Keep desktop column alignment straight while hiding grey placeholder box */
 div.quarto-post .listing-item-img-placeholder {
   background: transparent !important;
   border: none !important;
 }
 
+/* Quieter borderless category tags */
 div.quarto-post .listing-categories .listing-category {
-  border-radius: 999px;
-  font-size: 0.73rem;
-  padding: 0.12rem 0.55rem;
+  border-radius: 4px;
+  font-size: 0.74rem;
+  padding: 0.08rem 0.45rem;
   background-color: var(--site-surface);
-  border: 1px solid var(--site-border);
+  border: none;
   color: var(--site-muted);
   text-transform: none;
+}
+
+div.quarto-post .listing-categories .listing-category:hover {
+  background-color: var(--site-surface-hover);
+  color: var(--site-heading);
 }
 
 div.quarto-post .metadata {
@@ -219,8 +223,9 @@ div.quarto-post .metadata {
   color: var(--site-muted);
 }
 
-#quarto-margin-sidebar .quarto-listing-category-title {
-  font-size: 0.82rem;
+#quarto-margin-sidebar .quarto-listing-category-title,
+#quarto-margin-sidebar #toc-title {
+  font-size: 0.78rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -228,12 +233,14 @@ div.quarto-post .metadata {
 }
 
 #quarto-margin-sidebar .quarto-listing-category .category {
-  font-size: 0.88rem;
+  font-size: 0.87rem;
   color: var(--site-muted);
 }
 
-#quarto-margin-sidebar .quarto-listing-category .category.active {
-  color: var(--site-accent);
+#quarto-margin-sidebar .quarto-listing-category .category.active,
+.sidebar nav[role="doc-toc"] ul > li > a.active {
+  color: var(--site-accent) !important;
+  border-left-color: var(--site-accent) !important;
   font-weight: 600;
 }
 
@@ -244,7 +251,6 @@ div.sourceCode {
   border-radius: 6px;
 }
 
-/* Hide stray copy buttons attached to hidden OJS/echo:false code cells */
 .code-copy-outer-scaffold:has(.sourceCode.hidden) > .code-copy-button,
 .sourceCode.hidden + .code-copy-button {
   display: none !important;
@@ -255,7 +261,7 @@ code:not(.sourceCode) {
   border-radius: 4px;
   padding: 0.12em 0.35em;
   font-size: 0.88em;
-  color: #24292f;
+  color: var(--site-text);
 }
 
 /* Images & callouts */
@@ -283,7 +289,7 @@ main.content img:not(.ocf img) {
 /* Footer */
 .nav-footer {
   border-top: 1px solid var(--site-border) !important;
-  background-color: #ffffff !important;
+  background-color: var(--site-bg) !important;
   color: var(--site-muted);
   font-size: 0.88rem;
   padding-top: 1.1rem;
@@ -296,7 +302,7 @@ main.content img:not(.ocf img) {
 }
 
 .nav-footer a:hover {
-  color: var(--site-text);
+  color: var(--site-heading);
 }
 
 /* Mobile responsiveness */
