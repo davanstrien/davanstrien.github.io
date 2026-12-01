@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Selected projects, datasets, evaluation tools, and teaching materials on practical AI and cultural heritage collections.">
+<meta name="description" content="Selected projects, models, datasets, Spaces, tools, and teaching materials on practical AI and cultural heritage collections.">
 
 <title>Selected work – Daniel van Strien</title>
 <style>
@@ -38,6 +38,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
 <link href="../icons/favicon.ico" rel="icon">
+<script src="../site_libs/quarto-listing/list.min.js"></script>
+<script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -45,10 +47,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-34a19b7e30dbea67aed54d69a9435be4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-6baaf81978ca98f746dcd625262af5e9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-ab1e9cf233eea3b8a68dcb9b888b7ec2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-6baaf81978ca98f746dcd625262af5e9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -76,11 +82,129 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-tools-cards .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-section','listing-title','listing-kind','listing-icon','listing-description','listing-links',{ data: ['index'] },{ data: ['categories'] }],
+      
+      searchColumns: ["listing-section","listing-title","listing-kind","listing-icon","listing-description","listing-links"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-tools-cards'] = new List('listing-tools-cards', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-ocr-cards .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-section','listing-title','listing-kind','listing-icon','listing-description','listing-links',{ data: ['index'] },{ data: ['categories'] }],
+      
+      searchColumns: ["listing-section","listing-title","listing-kind","listing-icon","listing-description","listing-links"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-ocr-cards'] = new List('listing-ocr-cards', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-glam-cards .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-section','listing-title','listing-kind','listing-icon','listing-description','listing-links',{ data: ['index'] },{ data: ['categories'] }],
+      
+      searchColumns: ["listing-section","listing-title","listing-kind","listing-icon","listing-description","listing-links"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-glam-cards'] = new List('listing-glam-cards', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-curation-cards .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-section','listing-title','listing-kind','listing-icon','listing-description','listing-links',{ data: ['index'] },{ data: ['categories'] }],
+      
+      searchColumns: ["listing-section","listing-title","listing-kind","listing-icon","listing-description","listing-links"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-curation-cards'] = new List('listing-curation-cards', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  </script>
 <style>html{ scroll-behavior: smooth; }</style>
 <script defer="" src="https://cloud.umami.is/script.js" data-website-id="85cb27d6-dbf9-43d7-97d0-be4e6724de7a"></script>
 <meta name="msvalidate.01" content="4246174F24A3CB7C9CBEAA94E1FF8E84">
 <meta name="google-site-verification" content="C7WoFOEuA4Msbvvk-kgDd_C6VGphZTp3awy_acXjZYU">
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../styles.css">
 <meta property="og:title" content="Selected work – Daniel van Strien">
@@ -95,7 +219,187 @@ ul.task-list li input[type="checkbox"] {
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const queryPrefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+    const darkModeDefault = queryPrefersDark.matches;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    queryPrefersDark.addEventListener("change", e => {
+      if(window.localStorage.getItem("quarto-color-scheme") !== null)
+        return;
+      const alternate = e.matches
+      toggleColorMode(alternate);
+      refreshSafariScrollbar();
+      localAlternateSentinel = e.matches ? 'alternate' : 'default'; // this is used alongside local storage!
+      toggleGiscusIfUsed(alternate, darkModeDefault);
+    });
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -162,13 +466,14 @@ ul.task-list li input[type="checkbox"] {
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
             <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
@@ -177,14 +482,16 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#making-ai-tools-easier-to-use" id="toc-making-ai-tools-easier-to-use" class="nav-link active" data-scroll-target="#making-ai-tools-easier-to-use">Making AI tools easier to use</a></li>
-  <li><a href="#opening-cultural-collections-to-new-uses" id="toc-opening-cultural-collections-to-new-uses" class="nav-link" data-scroll-target="#opening-cultural-collections-to-new-uses">Opening cultural collections to new uses</a></li>
-  <li><a href="#understanding-what-makes-models-and-data-useful" id="toc-understanding-what-makes-models-and-data-useful" class="nav-link" data-scroll-target="#understanding-what-makes-models-and-data-useful">Understanding what makes models and data useful</a></li>
-  <li><a href="#sharing-practical-methods" id="toc-sharing-practical-methods" class="nav-link" data-scroll-target="#sharing-practical-methods">Sharing practical methods</a></li>
+  <li><a href="#document-triage-ocr-evaluation" id="toc-document-triage-ocr-evaluation" class="nav-link" data-scroll-target="#document-triage-ocr-evaluation">Document triage, OCR &amp; evaluation</a></li>
+  <li><a href="#cultural-heritage-small-glam-models" id="toc-cultural-heritage-small-glam-models" class="nav-link" data-scroll-target="#cultural-heritage-small-glam-models">Cultural heritage &amp; small GLAM models</a></li>
+  <li><a href="#community-datasets-curation" id="toc-community-datasets-curation" class="nav-link" data-scroll-target="#community-datasets-curation">Community datasets &amp; curation</a></li>
+  <li><a href="#teaching-writing-research" id="toc-teaching-writing-research" class="nav-link" data-scroll-target="#teaching-writing-research">Teaching, writing &amp; research</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
+<main class="content column-page-left" id="quarto-document-content" tabindex="-1">
+
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -193,7 +500,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-<div class="quarto-title-meta">
+<div class="quarto-title-meta column-page-left">
 
     
   
@@ -205,33 +512,257 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>A selection of projects, research and teaching that reflect how I work with AI, data and cultural collections.</p>
+<style>
+.sw-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin: 0.9rem 0 1.85rem;
+}
+@media (max-width: 760px) {
+  .sw-card-grid { grid-template-columns: 1fr; }
+}
+.sw-card {
+  min-width: 0;
+  background: var(--site-surface);
+  border: 1px solid var(--site-border);
+  border-radius: 7px;
+  padding: 0.95rem 1.05rem;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.15s ease;
+}
+.sw-card:hover {
+  border-color: var(--site-accent);
+}
+.sw-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.35rem 0.5rem;
+  margin-bottom: 0.3rem;
+  min-width: 0;
+}
+.sw-card-title {
+  font-weight: 650;
+  font-size: 0.96rem;
+  color: var(--site-heading, var(--site-text));
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.sw-card-title:hover {
+  color: var(--site-accent);
+}
+.sw-card-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  font-size: 0.7rem;
+  padding: 0.06rem 0.44rem;
+  border-radius: 4px;
+  border: 1px solid var(--site-border);
+  background: var(--site-bg, #ffffff);
+  color: var(--site-muted);
+  white-space: nowrap;
+}
+.sw-card-badge i {
+  font-size: 0.72rem;
+  opacity: 0.85;
+}
+.sw-card-desc {
+  font-size: 0.87rem;
+  color: var(--site-muted);
+  line-height: 1.5;
+  margin: 0;
+}
+.sw-card-links {
+  margin-top: auto;
+  padding-top: 0.55rem;
+  font-size: 0.81rem;
+  color: var(--site-muted);
+}
+</style>
+<p>A selection of models, datasets, Spaces, tools, and teaching that reflect how I work with practical AI, data, and cultural collections. Everything else lives on my <a href="https://huggingface.co/davanstrien">Hugging Face profile</a> and <a href="https://github.com/davanstrien">GitHub</a>.</p>
 <section id="making-ai-tools-easier-to-use" class="level2">
 <h2 class="anchored" data-anchor-id="making-ai-tools-easier-to-use">Making AI tools easier to use</h2>
-<p>I build tools and workflows that help people—and AI agents—work with models, datasets and compute.</p>
-<p>My <a href="https://huggingface.co/uv-scripts">UV scripts</a> provide self-contained recipes for tasks such as training classifiers, evaluating models and processing data. They run locally or on <a href="https://huggingface.co/docs/hub/jobs-overview">Hugging Face Jobs</a>, making it easier to move from an experiment to a repeatable workflow.</p>
-<p>I also contribute to Hugging Face’s command-line tools and documentation, including improvements to running Jobs, inspecting logs and understanding what to do next. My <a href="https://github.com/huggingface/datatrove/pull/497">DataTrove Jobs executor</a> connects data-processing pipelines to the same infrastructure.</p>
+<p>I build tools, libraries, and documentation that help people—and AI agents—work with models, datasets, and compute on <a href="https://huggingface.co/docs/hub/jobs">Hugging Face Jobs</a> and Storage Buckets, including the <a href="https://github.com/huggingface/datatrove/pull/497">DataTrove Jobs executor</a>, <a href="https://github.com/davanstrien/bucketbag">bucketbag</a>, and contributions to the <code>huggingface_hub</code> CLI and Hub docs.</p>
+<div id="listing-tools-cards" class="quarto-listing quarto-listing-container-custom">
+<div class="sw-card-grid">
+
+  <article class="sw-card">
+    <div class="sw-card-top">
+      <a class="sw-card-title" href="https://huggingface.co/uv-scripts">uv-scripts</a>
+      <span class="sw-card-badge"><i class="bi bi-code-slash" aria-hidden="true"></i>code · space</span>
+    </div>
+    <p class="sw-card-desc">Self-contained PEP 723 scripts for OCR, classification, embeddings, and vision on Hugging Face Jobs.</p>
+    
+    <div class="sw-card-links"><a href="https://github.com/davanstrien/uv-scripts">GitHub</a> · <a href="https://huggingface.co/datasets/uv-scripts/ocr">OCR scripts</a> · <a href="https://huggingface.co/spaces/uv-scripts/run-on-jobs">Run on Jobs</a></div>
+    
+  </article>
+
+  <article class="sw-card">
+    <div class="sw-card-top">
+      <a class="sw-card-title" href="https://github.com/davanstrien/saturate">saturate</a>
+      <span class="sw-card-badge"><i class="bi bi-code-slash" aria-hidden="true"></i>code</span>
+    </div>
+    <p class="sw-card-desc">Adaptive-concurrency batch inference client with resumable Hugging Face dataset and Bucket sinks.</p>
+    
+  </article>
+
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
 </section>
-<section id="opening-cultural-collections-to-new-uses" class="level2">
-<h2 class="anchored" data-anchor-id="opening-cultural-collections-to-new-uses">Opening cultural collections to new uses</h2>
-<p>I’m excited by what happens when people can build on openly shared data—often years later, in ways its publishers hadn’t anticipated.</p>
-<p>I started <a href="https://huggingface.co/biglam">BigLAM</a> in 2022 to help make library, archive and museum collections easier to discover and use for machine learning. British Library book text I shared then later became <a href="https://www.linkedin.com/posts/danielvanstrien_you-never-know-what-data-will-be-used-for-activity-7444331246907850752-BEwk">training data for a Victorian-language chatbot</a>.</p>
-<p>This work goes beyond putting files online. Recent projects include making over a million <a href="https://huggingface.co/datasets/biglam/british-library-book-images">British Library book images</a> searchable and using small models to identify and extract illustrations from <a href="https://huggingface.co/datasets/biglam/britannica-illustrated-pages">digitised Encyclopaedia Britannica volumes</a>. I share the resulting datasets, models and tools so others can explore the collections and build on the work.</p>
-<p>Through <a href="https://huggingface.co/small-models-for-glam">Small Models for GLAM</a>, which I co-maintain with William Mattingly, I’m extending this approach to reusable, task-specific models for cultural collections.</p>
+<section id="document-triage-ocr-evaluation" class="level2">
+<h2 class="anchored" data-anchor-id="document-triage-ocr-evaluation">Document triage, OCR &amp; evaluation</h2>
+<p>A recurring question in my work is whether a model or dataset is actually useful for the task someone needs to do—from my earlier research on <a href="https://www.turing.ac.uk/news/publications/assessing-impact-ocr-quality-downstream-nlp-tasks">how OCR quality affects downstream NLP tasks</a> and <a href="https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.124">Datasheets for Digital Cultural Heritage Datasets</a> to small routing models and collection-specific benchmarks.</p>
+<div id="listing-ocr-cards" class="quarto-listing quarto-listing-container-custom">
+<div class="sw-card-grid">
+
+  <article class="sw-card">
+    <div class="sw-card-top">
+      <a class="sw-card-title" href="https://huggingface.co/davanstrien/ocr-decision-0.8b">ocr-decision-0.8b</a>
+      <span class="sw-card-badge"><i class="bi bi-cpu" aria-hidden="true"></i>model</span>
+    </div>
+    <p class="sw-card-desc">Small 0.8B decision model for routing PDF pages between embedded text extraction and OCR.</p>
+    
+  </article>
+
+  <article class="sw-card">
+    <div class="sw-card-top">
+      <a class="sw-card-title" href="https://huggingface.co/davanstrien/page-script-id">page-script-id</a>
+      <span class="sw-card-badge"><i class="bi bi-cpu" aria-hidden="true"></i>model · space</span>
+    </div>
+    <p class="sw-card-desc">Fast CPU/ONNX page-level writing-script classifier (with higher-accuracy HGNet variant).</p>
+    
+    <div class="sw-card-links"><a href="https://huggingface.co/davanstrien/page-script-id-hgnet">HGNet variant</a> · <a href="https://huggingface.co/spaces/davanstrien/page-script-id-demo">Live demo</a></div>
+    
+  </article>
+
+  <article class="sw-card">
+    <div class="sw-card-top">
+      <a class="sw-card-title" href="https://github.com/davanstrien/ocr-bench">ocr-bench</a>
+      <span class="sw-card-badge"><i class="bi bi-code-slash" aria-hidden="true"></i>code</span>
+    </div>
+    <p class="sw-card-desc">Build collection-specific OCR leaderboards on HF Jobs using VLM judges and human review.</p>
+    
+    <div class="sw-card-links"><a href="../posts/2026/ocr-old-scans/">Benchmarking old scans</a></div>
+    
+  </article>
+
+  <article class="sw-card">
+    <div class="sw-card-top">
+      <a class="sw-card-title" href="https://huggingface.co/spaces/finebooks/bhl-ocr-leaderboard">BHL OCR Leaderboard</a>
+      <span class="sw-card-badge"><i class="bi bi-window" aria-hidden="true"></i>space · code</span>
+    </div>
+    <p class="sw-card-desc">Reference-based evaluation of open OCR models against expert transcriptions of historical books.</p>
+    
+    <div class="sw-card-links"><a href="https://huggingface.co/blog/finebooks/historical-books-ocr-leaderboard">Write-up</a> · <a href="https://huggingface.co/spaces/davanstrien/ocr-time-machine">OCR Time Machine</a> · <a href="https://github.com/finebooks/bhl-ocr-eval">Eval repo</a></div>
+    
+  </article>
+
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
 </section>
-<section id="understanding-what-makes-models-and-data-useful" class="level2">
-<h2 class="anchored" data-anchor-id="understanding-what-makes-models-and-data-useful">Understanding what makes models and data useful</h2>
-<p>A recurring question in my work is whether a model or dataset is useful for the task someone actually needs to do.</p>
-<p>My research on <a href="https://www.turing.ac.uk/news/publications/assessing-impact-ocr-quality-downstream-nlp-tasks">the impact of OCR quality on downstream NLP tasks</a> examined how recognition errors affect subsequent analysis. Today, I develop <a href="https://github.com/davanstrien/ocr-bench">OCR Bench</a> for collection-specific comparisons using model judges and human review. Through <a href="https://huggingface.co/finebooks">FineBooks</a>, I also work on the <a href="https://huggingface.co/spaces/finebooks/bhl-ocr-leaderboard">BHL OCR leaderboard</a>, evaluating open models against expert transcriptions of historical books. Our <a href="https://huggingface.co/blog/finebooks/historical-books-ocr-leaderboard">write-up</a> explains the methods, findings and limitations.</p>
-<p>I also co-authored <a href="https://openhumanitiesdata.metajnl.com/articles/10.5334/johd.124">Datasheets for Digital Cultural Heritage Datasets</a>, helping document the context and limitations that matter when reusing collections.</p>
-<p>Beyond cultural heritage, I contributed to BigScience’s collaborative data work for <a href="https://arxiv.org/abs/2303.03915">ROOTS</a> and <a href="https://arxiv.org/abs/2211.05100">BLOOM</a>. My work on <a href="https://huggingface.co/blog/dibt">Data is Better Together</a> and <a href="https://huggingface.co/blog/davanstrien/fineweb-c">FineWeb-C</a> explores community participation in annotating and improving multilingual datasets.</p>
+<section id="cultural-heritage-small-glam-models" class="level2">
+<h2 class="anchored" data-anchor-id="cultural-heritage-small-glam-models">Cultural heritage &amp; small GLAM models</h2>
+<p>I started <a href="https://huggingface.co/biglam">BigLAM</a> in 2022 to make library, archive, and museum collections easier to discover and reuse—sometimes years later in unexpected ways, like British Library book text becoming <a href="https://www.linkedin.com/posts/danielvanstrien_you-never-know-what-data-will-be-used-for-activity-7444331246907850752-BEwk">training data for a Victorian-language chatbot</a>. With William Mattingly, I also co-maintain <a href="https://huggingface.co/small-models-for-glam">Small Models for GLAM</a> for reusable, task-specific models.</p>
+<div id="listing-glam-cards" class="quarto-listing quarto-listing-container-custom">
+<div class="sw-card-grid">
+
+  <article class="sw-card">
+    <div class="sw-card-top">
+      <a class="sw-card-title" href="https://huggingface.co/datasets/biglam/britannica-illustrated-pages">biglam/britannica-illustrated-pages</a>
+      <span class="sw-card-badge"><i class="bi bi-database" aria-hidden="true"></i>dataset</span>
+    </div>
+    <p class="sw-card-desc">Illustrated pages, segmentation masks, and captions from historic Encyclopaedia Britannica editions.</p>
+    
+    <div class="sw-card-links"><a href="https://huggingface.co/small-models-for-glam/historical-illustration-detector">Illustration detector</a></div>
+    
+  </article>
+
+  <article class="sw-card">
+    <div class="sw-card-top">
+      <a class="sw-card-title" href="https://huggingface.co/datasets/biglam/british-library-book-images">biglam/british-library-book-images</a>
+      <span class="sw-card-badge"><i class="bi bi-database" aria-hidden="true"></i>dataset</span>
+    </div>
+    <p class="sw-card-desc">Over a million public-domain British Library book illustrations enriched with embeddings for search.</p>
+    
+    <div class="sw-card-links"><a href="https://huggingface.co/datasets/biglam/blbooks-parquet">BL books text</a></div>
+    
+  </article>
+
+  <article class="sw-card">
+    <div class="sw-card-top">
+      <a class="sw-card-title" href="https://huggingface.co/small-models-for-glam">Small Models for GLAM</a>
+      <span class="sw-card-badge"><i class="bi bi-cpu" aria-hidden="true"></i>models</span>
+    </div>
+    <p class="sw-card-desc">Reusable, task-specific models for catalogue cards, Iconclass tagging, illustrations, and Kraken OCR.</p>
+    
+    <div class="sw-card-links"><a href="https://huggingface.co/small-models-for-glam/index-card-extractor-4b-v0.1">Card extractor</a> · <a href="https://huggingface.co/small-models-for-glam/iconclass-vlm">Iconclass VLM</a> · <a href="https://huggingface.co/small-models-for-glam/kraken-ppocrv6-medium">Kraken OCR</a> · <a href="../posts/2026/structured-records-from-cards/">Post</a></div>
+    
+  </article>
+
+  <article class="sw-card">
+    <div class="sw-card-top">
+      <a class="sw-card-title" href="https://huggingface.co/spaces/davanstrien/apollo-11-search">Apollo 11 Transcript Search</a>
+      <span class="sw-card-badge"><i class="bi bi-window" aria-hidden="true"></i>space</span>
+    </div>
+    <p class="sw-card-desc">Keyword and semantic search over historical mission transcripts running on free CPU.</p>
+    
+    <div class="sw-card-links"><a href="https://huggingface.co/biglam">BigLAM org</a> · <a href="https://github.com/davanstrien/flyswot">flyswot</a></div>
+    
+  </article>
+
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
 </section>
-<section id="sharing-practical-methods" class="level2">
-<h2 class="anchored" data-anchor-id="sharing-practical-methods">Sharing practical methods</h2>
-<p>I write teaching materials that help people apply machine learning to their own questions and collections.</p>
-<p>These include the co-authored <a href="https://programminghistorian.org/en/lessons/computer-vision-deep-learning-pt1">Computer Vision for the Humanities</a> lessons for <em>The Programming Historian</em> and <a href="https://proceedings.mlr.press/v170/strien22a.html">An Introduction to AI for GLAM</a>.</p>
-<p>The co-authored <a href="https://flyswot.github.io/book/">Flyswot book</a> documents how we built a machine-learning pipeline to identify mislabelled manuscript pages as part of a library workflow.</p>
-<p>I’m also writing <a href="https://danielvanstrien.xyz/ai-patterns-for-glam/">AI Design Patterns for Information Professionals</a>, a book in progress connecting practical techniques with decisions about data, evaluation and use.</p>
+<section id="community-datasets-curation" class="level2">
+<h2 class="anchored" data-anchor-id="community-datasets-curation">Community datasets &amp; curation</h2>
+<p>Beyond cultural heritage, I contributed to BigScience’s collaborative data work on <a href="https://arxiv.org/abs/2303.03915">ROOTS</a> and <a href="https://arxiv.org/abs/2211.05100">BLOOM</a>, co-led <a href="https://huggingface.co/blog/dibt">Data is Better Together</a>, and build small classifiers and distilled datasets for curating large collections (such as <a href="../posts/2026/agents-data-curation/">FinePDFs curation</a> and <a href="../posts/2026/distilling-qwen38-datatrove-jobs/">DataTrove distillation</a>).</p>
+<div id="listing-curation-cards" class="quarto-listing quarto-listing-container-custom">
+<div class="sw-card-grid">
+
+  <article class="sw-card">
+    <div class="sw-card-top">
+      <a class="sw-card-title" href="https://huggingface.co/datasets/data-is-better-together/fineweb-c">data-is-better-together/fineweb-c</a>
+      <span class="sw-card-badge"><i class="bi bi-database" aria-hidden="true"></i>dataset</span>
+    </div>
+    <p class="sw-card-desc">Community-annotated multilingual educational-quality labels across web documents.</p>
+    
+    <div class="sw-card-links"><a href="https://huggingface.co/blog/davanstrien/fineweb-c">Write-up</a> · <a href="https://huggingface.co/datasets/data-is-better-together/10k_prompts_ranked">10k prompts ranked</a></div>
+    
+  </article>
+
+  <article class="sw-card">
+    <div class="sw-card-top">
+      <a class="sw-card-title" href="https://huggingface.co/datasets/librarian-bots/arxiv-metadata-snapshot">librarian-bots/arxiv-metadata-snapshot</a>
+      <span class="sw-card-badge"><i class="bi bi-database" aria-hidden="true"></i>dataset</span>
+    </div>
+    <p class="sw-card-desc">Continuously updated Parquet mirror of arXiv paper metadata.</p>
+    
+    <div class="sw-card-links"><a href="https://huggingface.co/librarian-bots">Librarian Bots org</a></div>
+    
+  </article>
+
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+<section id="teaching-writing-research" class="level2">
+<h2 class="anchored" data-anchor-id="teaching-writing-research">Teaching, writing &amp; research</h2>
+<p>I write practical guides and teaching materials to help information professionals and researchers apply machine learning to their own collections:</p>
+<ul>
+<li><strong><a href="https://danielvanstrien.xyz/ai-patterns-for-glam/">AI Design Patterns for Information Professionals</a></strong> — a book in progress connecting practical techniques with decisions about data, evaluation, and use.</li>
+<li><strong><a href="https://programminghistorian.org/en/lessons/computer-vision-deep-learning-pt1">Computer Vision for the Humanities</a></strong> — co-authored peer-reviewed lessons for <em>The Programming Historian</em>, alongside <a href="https://proceedings.mlr.press/v170/strien22a.html">An Introduction to AI for GLAM</a>.</li>
+<li><strong><a href="https://flyswot.github.io/book/">The Flyswot book</a></strong> — co-authored case study on building a machine-learning pipeline to identify mislabelled manuscript pages in a library workflow.</li>
+<li><strong><a href="../slides.html">Slides</a></strong> — decks from recent talks and workshops for libraries, archives, and digital humanities communities.</li>
+</ul>
+
 
 
 </section>
@@ -239,6 +770,54 @@ ul.task-list li input[type="checkbox"] {
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
     const anchorJS = new window.AnchorJS();
     anchorJS.options = {

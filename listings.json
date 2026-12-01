@@ -51,6 +51,10 @@
     ]
   },
   {
+    "listing": "/pages/projects.html",
+    "items": []
+  },
+  {
     "listing": "/slides.html",
     "items": [
       "/slides/glam-labs-futures-2026/index.html",

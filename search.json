@@ -18,35 +18,42 @@
     "href": "pages/projects.html",
     "title": "Selected work",
     "section": "",
-    "text": "A selection of projects, research and teaching that reflect how I work with AI, data and cultural collections."
+    "text": "A selection of models, datasets, Spaces, tools, and teaching that reflect how I work with practical AI, data, and cultural collections. Everything else lives on my Hugging Face profile and GitHub."
   },
   {
     "objectID": "pages/projects.html#making-ai-tools-easier-to-use",
     "href": "pages/projects.html#making-ai-tools-easier-to-use",
     "title": "Selected work",
     "section": "Making AI tools easier to use",
-    "text": "Making AI tools easier to use\nI build tools and workflows that help people—and AI agents—work with models, datasets and compute.\nMy UV scripts provide self-contained recipes for tasks such as training classifiers, evaluating models and processing data. They run locally or on Hugging Face Jobs, making it easier to move from an experiment to a repeatable workflow.\nI also contribute to Hugging Face’s command-line tools and documentation, including improvements to running Jobs, inspecting logs and understanding what to do next. My DataTrove Jobs executor connects data-processing pipelines to the same infrastructure."
+    "text": "Making AI tools easier to use\nI build tools, libraries, and documentation that help people—and AI agents—work with models, datasets, and compute on Hugging Face Jobs and Storage Buckets, including the DataTrove Jobs executor, bucketbag, and contributions to the huggingface_hub CLI and Hub docs.\n\n\n\n  \n    \n      uv-scripts\n      code · space\n    \n    Self-contained PEP 723 scripts for OCR, classification, embeddings, and vision on Hugging Face Jobs.\n    \n    GitHub · OCR scripts · Run on Jobs\n    \n  \n\n  \n    \n      saturate\n      code\n    \n    Adaptive-concurrency batch inference client with resumable Hugging Face dataset and Bucket sinks.\n    \n  \n\n\nNo matching items"
   },
   {
-    "objectID": "pages/projects.html#opening-cultural-collections-to-new-uses",
-    "href": "pages/projects.html#opening-cultural-collections-to-new-uses",
+    "objectID": "pages/projects.html#document-triage-ocr-evaluation",
+    "href": "pages/projects.html#document-triage-ocr-evaluation",
     "title": "Selected work",
-    "section": "Opening cultural collections to new uses",
-    "text": "Opening cultural collections to new uses\nI’m excited by what happens when people can build on openly shared data—often years later, in ways its publishers hadn’t anticipated.\nI started BigLAM in 2022 to help make library, archive and museum collections easier to discover and use for machine learning. British Library book text I shared then later became training data for a Victorian-language chatbot.\nThis work goes beyond putting files online. Recent projects include making over a million British Library book images searchable and using small models to identify and extract illustrations from digitised Encyclopaedia Britannica volumes. I share the resulting datasets, models and tools so others can explore the collections and build on the work.\nThrough Small Models for GLAM, which I co-maintain with William Mattingly, I’m extending this approach to reusable, task-specific models for cultural collections."
+    "section": "Document triage, OCR & evaluation",
+    "text": "Document triage, OCR & evaluation\nA recurring question in my work is whether a model or dataset is actually useful for the task someone needs to do—from my earlier research on how OCR quality affects downstream NLP tasks and Datasheets for Digital Cultural Heritage Datasets to small routing models and collection-specific benchmarks.\n\n\n\n  \n    \n      ocr-decision-0.8b\n      model\n    \n    Small 0.8B decision model for routing PDF pages between embedded text extraction and OCR.\n    \n  \n\n  \n    \n      page-script-id\n      model · space\n    \n    Fast CPU/ONNX page-level writing-script classifier (with higher-accuracy HGNet variant).\n    \n    HGNet variant · Live demo\n    \n  \n\n  \n    \n      ocr-bench\n      code\n    \n    Build collection-specific OCR leaderboards on HF Jobs using VLM judges and human review.\n    \n    Benchmarking old scans\n    \n  \n\n  \n    \n      BHL OCR Leaderboard\n      space · code\n    \n    Reference-based evaluation of open OCR models against expert transcriptions of historical books.\n    \n    Write-up · OCR Time Machine · Eval repo\n    \n  \n\n\nNo matching items"
   },
   {
-    "objectID": "pages/projects.html#understanding-what-makes-models-and-data-useful",
-    "href": "pages/projects.html#understanding-what-makes-models-and-data-useful",
+    "objectID": "pages/projects.html#cultural-heritage-small-glam-models",
+    "href": "pages/projects.html#cultural-heritage-small-glam-models",
     "title": "Selected work",
-    "section": "Understanding what makes models and data useful",
-    "text": "Understanding what makes models and data useful\nA recurring question in my work is whether a model or dataset is useful for the task someone actually needs to do.\nMy research on the impact of OCR quality on downstream NLP tasks examined how recognition errors affect subsequent analysis. Today, I develop OCR Bench for collection-specific comparisons using model judges and human review. Through FineBooks, I also work on the BHL OCR leaderboard, evaluating open models against expert transcriptions of historical books. Our write-up explains the methods, findings and limitations.\nI also co-authored Datasheets for Digital Cultural Heritage Datasets, helping document the context and limitations that matter when reusing collections.\nBeyond cultural heritage, I contributed to BigScience’s collaborative data work for ROOTS and BLOOM. My work on Data is Better Together and FineWeb-C explores community participation in annotating and improving multilingual datasets."
+    "section": "Cultural heritage & small GLAM models",
+    "text": "Cultural heritage & small GLAM models\nI started BigLAM in 2022 to make library, archive, and museum collections easier to discover and reuse—sometimes years later in unexpected ways, like British Library book text becoming training data for a Victorian-language chatbot. With William Mattingly, I also co-maintain Small Models for GLAM for reusable, task-specific models.\n\n\n\n  \n    \n      biglam/britannica-illustrated-pages\n      dataset\n    \n    Illustrated pages, segmentation masks, and captions from historic Encyclopaedia Britannica editions.\n    \n    Illustration detector\n    \n  \n\n  \n    \n      biglam/british-library-book-images\n      dataset\n    \n    Over a million public-domain British Library book illustrations enriched with embeddings for search.\n    \n    BL books text\n    \n  \n\n  \n    \n      Small Models for GLAM\n      models\n    \n    Reusable, task-specific models for catalogue cards, Iconclass tagging, illustrations, and Kraken OCR.\n    \n    Card extractor · Iconclass VLM · Kraken OCR · Post\n    \n  \n\n  \n    \n      Apollo 11 Transcript Search\n      space\n    \n    Keyword and semantic search over historical mission transcripts running on free CPU.\n    \n    BigLAM org · flyswot\n    \n  \n\n\nNo matching items"
   },
   {
-    "objectID": "pages/projects.html#sharing-practical-methods",
-    "href": "pages/projects.html#sharing-practical-methods",
+    "objectID": "pages/projects.html#community-datasets-curation",
+    "href": "pages/projects.html#community-datasets-curation",
     "title": "Selected work",
-    "section": "Sharing practical methods",
-    "text": "Sharing practical methods\nI write teaching materials that help people apply machine learning to their own questions and collections.\nThese include the co-authored Computer Vision for the Humanities lessons for The Programming Historian and An Introduction to AI for GLAM.\nThe co-authored Flyswot book documents how we built a machine-learning pipeline to identify mislabelled manuscript pages as part of a library workflow.\nI’m also writing AI Design Patterns for Information Professionals, a book in progress connecting practical techniques with decisions about data, evaluation and use."
+    "section": "Community datasets & curation",
+    "text": "Community datasets & curation\nBeyond cultural heritage, I contributed to BigScience’s collaborative data work on ROOTS and BLOOM, co-led Data is Better Together, and build small classifiers and distilled datasets for curating large collections (such as FinePDFs curation and DataTrove distillation).\n\n\n\n  \n    \n      data-is-better-together/fineweb-c\n      dataset\n    \n    Community-annotated multilingual educational-quality labels across web documents.\n    \n    Write-up · 10k prompts ranked\n    \n  \n\n  \n    \n      librarian-bots/arxiv-metadata-snapshot\n      dataset\n    \n    Continuously updated Parquet mirror of arXiv paper metadata.\n    \n    Librarian Bots org\n    \n  \n\n\nNo matching items"
+  },
+  {
+    "objectID": "pages/projects.html#teaching-writing-research",
+    "href": "pages/projects.html#teaching-writing-research",
+    "title": "Selected work",
+    "section": "Teaching, writing & research",
+    "text": "Teaching, writing & research\nI write practical guides and teaching materials to help information professionals and researchers apply machine learning to their own collections:\n\nAI Design Patterns for Information Professionals — a book in progress connecting practical techniques with decisions about data, evaluation, and use.\nComputer Vision for the Humanities — co-authored peer-reviewed lessons for The Programming Historian, alongside An Introduction to AI for GLAM.\nThe Flyswot book — co-authored case study on building a machine-learning pipeline to identify mislabelled manuscript pages in a library workflow.\nSlides — decks from recent talks and workshops for libraries, archives, and digital humanities communities."
   },
   {
     "objectID": "posts/post-with-code/2020-05-03-multi-model.html",
