@@ -17,7 +17,19 @@
 <width>144</width>
 </image>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Wed, 18 Nov 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Three cheap checks for OCR output stuck in a loop</title>
+  <dc:creator>Daniel van Strien</dc:creator>
+  <link>https://danielvanstrien.xyz/posts/2026/ocr-loop-checks/</link>
+  <description><![CDATA[ VLM-based OCR models sometimes repeat themselves until they run out of tokens. Three small checks catch it without another model. ]]></description>
+  <category>ocr</category>
+  <category>glam</category>
+  <category>huggingface</category>
+  <guid>https://danielvanstrien.xyz/posts/2026/ocr-loop-checks/</guid>
+  <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://danielvanstrien.xyz/posts/2026/ocr-loop-checks/fig-looped-page.png" medium="image" type="image/png" height="75" width="144"/>
+</item>
 <item>
   <title>OCR with open models got about 5× cheaper in 18 months</title>
   <dc:creator>Daniel van Strien</dc:creator>
@@ -258,19 +270,6 @@
   <guid>https://danielvanstrien.xyz/posts/2025/grpo/trl_log_completions_to_hf_datasets.html</guid>
   <pubDate>Thu, 20 Feb 2025 00:00:00 GMT</pubDate>
   <media:content url="https://raw.githubusercontent.com/davanstrien/blog/refs/heads/main/posts/2025/grpo/assets/whale.png" medium="image" type="image/png"/>
-</item>
-<item>
-  <title>Distiling DeepSeek reasoning to ModernBERT classifiers</title>
-  <dc:creator>Daniel van Strien</dc:creator>
-  <link>https://danielvanstrien.xyz/posts/2025/deepseek/distil-deepseek-modernbert.html</link>
-  <description><![CDATA[ How can we use the reasoning ability of DeepSeek to generate synthetic labels for fine tuning a ModernBERT model? ]]></description>
-  <category>huggingface</category>
-  <category>datasets</category>
-  <category>synthetic-data</category>
-  <category>fine-tuning</category>
-  <guid>https://danielvanstrien.xyz/posts/2025/deepseek/distil-deepseek-modernbert.html</guid>
-  <pubDate>Wed, 29 Jan 2025 00:00:00 GMT</pubDate>
-  <media:content url="https://github.com/davanstrien/blog/raw/refs/heads/main/posts/2025/modern-bert-sythetic-labels/bert-illustration.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
 </rss>

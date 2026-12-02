@@ -2,6 +2,7 @@
   {
     "listing": "/index.html",
     "items": [
+      "/posts/2026/ocr-loop-checks/index.html",
       "/posts/2026/ocr-cost-trend/index.html",
       "/posts/2026/agents-data-curation/index.html",
       "/posts/2026/distilling-qwen38-datatrove-jobs/index.html",
