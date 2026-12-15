@@ -29,9 +29,14 @@
 - section: ocr
   title: "ocr-decision-0.8b"
   path: https://huggingface.co/davanstrien/ocr-decision-0.8b
-  kind: "model"
+  kind: "model · space"
   icon: bi-cpu
   description: "Small 0.8B decision model for routing PDF pages between embedded text extraction and OCR."
+  links:
+    - label: "Live demo"
+      href: https://huggingface.co/spaces/davanstrien/ocr-decision-0.8b-demo
+    - label: "OCR loop checks"
+      href: ../posts/2026/ocr-loop-checks/
 
 - section: ocr
   title: "page-script-id"
@@ -70,6 +75,23 @@
       href: https://github.com/finebooks/bhl-ocr-eval
 
 # --- Cultural heritage & small GLAM models ---
+- section: glam
+  title: "biglam/europeana-newspaper-photographs"
+  path: https://huggingface.co/datasets/biglam/europeana-newspaper-photographs
+  kind: "dataset"
+  icon: bi-database
+  description: "Public-domain photographs extracted from historical European newspapers with page provenance and rights metadata."
+
+- section: glam
+  title: "Historic Newspaper Photo Detectors"
+  path: https://huggingface.co/small-models-for-glam/historic-newspaper-photo-detector-rfdetr
+  kind: "models"
+  icon: bi-cpu
+  description: "Apache-2.0 RF-DETR and D-FINE detectors trained to extract photographs from historical broadsheet pages."
+  links:
+    - label: "D-FINE variant"
+      href: https://huggingface.co/small-models-for-glam/historic-newspaper-photo-detector-dfine
+
 - section: glam
   title: "biglam/britannica-illustrated-pages"
   path: https://huggingface.co/datasets/biglam/britannica-illustrated-pages

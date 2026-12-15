@@ -104,6 +104,40 @@ a:hover {
   margin-bottom: 0;
 }
 
+/* Compact "Start here" strip on homepage */
+.home-start ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+main.content .home-start li {
+  background: var(--site-surface);
+  border: 1px solid var(--site-border);
+  border-radius: 6px;
+  padding: 0.75rem 0.9rem;
+  font-size: 0.87rem;
+  line-height: 1.48;
+  color: var(--site-muted);
+}
+
+main.content .home-start + section h2 {
+  margin-top: 1.65rem;
+}
+
+.home-start li a {
+  color: var(--site-heading);
+  text-decoration: none;
+}
+
+.home-start li a:hover {
+  color: var(--site-accent);
+  text-decoration: underline;
+}
+
 /* Main article & page typography */
 main.content p,
 main.content li {
@@ -318,6 +352,15 @@ main.content img:not(.ocf img) {
 
   .home-intro p {
     font-size: 1rem;
+  }
+
+  .home-start ul {
+    grid-template-columns: 1fr;
+    gap: 0.55rem;
+  }
+
+  main.content .home-start + section h2 {
+    margin-top: 1.25rem;
   }
 
   div.quarto-post .thumbnail {
