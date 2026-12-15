@@ -2,226 +2,226 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://danielvanstrien.xyz/index.html</loc>
-    <lastmod>2026-12-02T09:57:04.056Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.259Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/pages/projects.html</loc>
-    <lastmod>2026-12-02T09:57:04.058Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.261Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/post-with-code/2020-05-03-multi-model.html</loc>
-    <lastmod>2026-12-02T09:57:04.127Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.339Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/post-with-code/semantic-model-search/2022-07-26-semantic-search-ml-models.html</loc>
-    <lastmod>2026-12-02T09:57:04.265Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.508Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/post-with-code/2023-06-07-hub-dataset-danguage_detection.html</loc>
-    <lastmod>2026-12-02T09:57:04.171Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.392Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/post-with-code/optuna/2020-07-01-optuna.html</loc>
-    <lastmod>2026-12-02T09:57:04.263Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.506Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/post-with-code/colpali/2024-09-23-generate_colpali_dataset.html</loc>
-    <lastmod>2026-12-02T09:57:04.232Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.471Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/post-with-code/colpali-qdrant/2024-10-02_using_colpali_with_qdrant.html</loc>
-    <lastmod>2026-12-02T09:57:04.228Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.467Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/post-with-code/datasets-groupby/2023-09-18-datasets-groupby.html</loc>
-    <lastmod>2026-12-02T09:57:04.235Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.474Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/post-with-code/datasets-with-qdrant/2023-11-08-datasets_to_qdrant.html</loc>
-    <lastmod>2026-12-02T09:57:04.247Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.487Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/post-with-code/label-studio-hub/2022-09-07-label-studio-annotations-hub.html</loc>
-    <lastmod>2026-12-02T09:57:04.259Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.502Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2026/ocr-cost-trend/index.html</loc>
-    <lastmod>2026-12-02T09:57:04.106Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.313Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2026/agent-race/index.html</loc>
-    <lastmod>2026-12-02T09:57:04.091Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.297Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2026/re-ocr-collections/index.html</loc>
-    <lastmod>2026-12-02T09:57:04.119Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.330Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2026/structured-records-from-cards/index.html</loc>
-    <lastmod>2026-12-02T09:57:04.120Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.331Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2026/buckets-data-backend/index.html</loc>
-    <lastmod>2026-12-02T09:57:04.098Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.304Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2026/hf-streaming-unsloth/train-massive-datasets-without-downloading.html</loc>
-    <lastmod>2026-12-02T09:57:04.099Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.305Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2026/agent-sentiment/index.html</loc>
-    <lastmod>2026-12-02T09:57:04.095Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.302Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/plain-text/2024-05-15-self-instruct.html</loc>
-    <lastmod>2026-12-02T09:57:04.125Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.336Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/plain-text/synthetic-data-generation/2024-05-03-synethic-data-1.html</loc>
-    <lastmod>2026-12-02T09:57:04.126Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.339Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2024/12/23/fineweb-filter-polars.html</loc>
-    <lastmod>2026-12-02T09:57:04.063Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.267Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2025/who-benefits-rethinking-library-data-ai/libraries-as-training-data.html</loc>
-    <lastmod>2026-12-02T09:57:04.091Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.296Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2025/FineWeb-c/scandinavian-content-filtering-fineweb.html</loc>
-    <lastmod>2026-12-02T09:57:04.067Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.272Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2025/reasoning-models/generating-structured-data-extraction-dataset-with-qwq-and-curator.html</loc>
-    <lastmod>2026-12-02T09:57:04.089Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.294Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2025/vllm/modern_inference_modernbert.html</loc>
-    <lastmod>2026-12-02T09:57:04.089Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.295Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2025/hf-jobs/vllm-batch-inference.html</loc>
-    <lastmod>2026-12-02T09:57:04.083Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.289Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/slides.html</loc>
-    <lastmod>2026-12-02T09:57:04.266Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.509Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/slides/glam-labs-futures-2026/index.html</loc>
-    <lastmod>2026-12-02T09:57:04.267Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.510Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/slides/open-source-ai-glams/index.html</loc>
-    <lastmod>2026-12-02T09:57:04.269Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.512Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/slides/dhd-webinar-2026-may-05/index.html</loc>
-    <lastmod>2026-12-02T09:57:04.266Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.509Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/slides/iiif-illustration-detector/index.html</loc>
-    <lastmod>2026-12-02T09:57:04.269Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.511Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/about.html</loc>
-    <lastmod>2026-12-02T09:57:04.056Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.259Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2025/deepseek/distil-deepseek-modernbert.html</loc>
-    <lastmod>2026-12-02T09:57:04.068Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.272Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2025/grpo/trl_log_completions_to_hf_datasets.html</loc>
-    <lastmod>2026-12-02T09:57:04.082Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.287Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2025/FineWeb-c/how-fine-is-fineweb2.html</loc>
-    <lastmod>2026-12-02T09:57:04.066Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.271Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2025/iconclass-vlm-sft/trl-vlm-fine-tuning-iconclass.html</loc>
-    <lastmod>2026-12-02T09:57:04.087Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.293Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2024/11/local-vision-language-model-lm-studio.html</loc>
-    <lastmod>2026-12-02T09:57:04.062Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.266Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/plain-text/2023-11-27-model-card.html</loc>
-    <lastmod>2026-12-02T09:57:04.124Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.335Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/plain-text/flyswot/2021-12-22-flyswot.html</loc>
-    <lastmod>2026-12-02T09:57:04.125Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.336Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/plain-text/autotrain/2023-02-22-autotrain.html</loc>
-    <lastmod>2026-12-02T09:57:04.125Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.336Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2026/agent-trained-classifier/index.html</loc>
-    <lastmod>2026-12-02T09:57:04.097Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.303Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2026/ocr-old-scans/index.html</loc>
-    <lastmod>2026-12-02T09:57:04.119Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.330Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2026/nuextract-index-cards/index.html</loc>
-    <lastmod>2026-12-02T09:57:04.100Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.308Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2026/agent-race-traces/index.html</loc>
-    <lastmod>2026-12-02T09:57:04.091Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.297Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2026/ocr-loop-checks/index.html</loc>
-    <lastmod>2026-12-02T09:57:04.117Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.327Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2026/distilling-qwen38-datatrove-jobs/index.html</loc>
-    <lastmod>2026-12-02T09:57:04.099Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.305Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/2026/agents-data-curation/index.html</loc>
-    <lastmod>2026-12-02T09:57:04.098Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.304Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/post-with-code/readme_auto_generate/2023-03-07-readme-template.html</loc>
-    <lastmod>2026-12-02T09:57:04.264Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.506Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/post-with-code/langfuse-tracing/Langfuse_+_HF_inference_endpoints.html</loc>
-    <lastmod>2026-12-02T09:57:04.259Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.502Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/post-with-code/dask/2022-06-20-dask-and-datasets.html</loc>
-    <lastmod>2026-12-02T09:57:04.234Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.473Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/post-with-code/2020-10-12-labelling_vs_classification_models.html</loc>
-    <lastmod>2026-12-02T09:57:04.135Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.350Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/post-with-code/detr/2022-08-16-detr-object-detection.html</loc>
-    <lastmod>2026-12-02T09:57:04.254Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.496Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/post-with-code/2021-12-30-hf-hub-model-storage.html</loc>
-    <lastmod>2026-12-02T09:57:04.138Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.353Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/post-with-code/metadata-explore/2023_01_16_hub_api_explore copy.html</loc>
-    <lastmod>2026-12-02T09:57:04.261Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.503Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/posts/post-with-code/2022-01-13-image_search.html</loc>
-    <lastmod>2026-12-02T09:57:04.168Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.390Z</lastmod>
   </url>
   <url>
     <loc>https://danielvanstrien.xyz/pages/memes/index.html</loc>
-    <lastmod>2026-12-02T09:57:04.058Z</lastmod>
+    <lastmod>2026-12-15T09:34:56.261Z</lastmod>
   </url>
 </urlset>

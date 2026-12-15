@@ -111,6 +111,7 @@
 </item>
 <item>
   <title>Filtering 1 TB of FineWeb-Edu for $2.40 using Buckets and Jobs</title>
+  <dc:creator>Daniel van Strien</dc:creator>
   <link>https://danielvanstrien.xyz/posts/2026/buckets-data-backend/</link>
   <description><![CDATA[ A quick look at using Hugging Face Jobs + Storage Buckets to filter a big dataset — DuckDB does the heavy scan, Polars picks up the result, a bucket is the handoff. ~1 TB filtered for about $2.40. ]]></description>
   <category>data-engineering</category>
