@@ -24,6 +24,12 @@ title-block-banner: false
 Machine Learning Librarian at [Hugging Face](https://huggingface.co/). I write about practical AI, small task-specific models, datasets, and working with cultural heritage collections.
 :::
 
+::: {.home-start role="navigation" aria-label="Start here"}
+- [**Open OCR & cost**](posts/2026/ocr-cost-trend/) — Measuring open OCR models on real scans: cost trends, loop checks, and leaderboards.
+- [**HF Jobs & Buckets**](posts/2026/buckets-data-backend/) — Serverless batch data workflows using Hugging Face Jobs, Storage Buckets, and uv-scripts.
+- [**Selected work**](pages/projects.qmd) — Curated models, datasets, Spaces, and tools for practical AI and cultural heritage.
+:::
+
 ## Writing
 
 ::: {#posts-listing}

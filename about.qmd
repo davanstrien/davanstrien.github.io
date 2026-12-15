@@ -26,7 +26,7 @@ about:
 
 Hi, I’m Daniel van Strien, a Machine Learning Librarian at [Hugging Face](https://huggingface.co/).
 
-I work on practical AI and the tools that make it easier to use. That includes building datasets, training and evaluating models, and contributing to the command-line tools, infrastructure and documentation that people and AI agents use to get things done.
+I work on practical AI and the tools that make it easier to use. That includes building datasets, training and evaluating models, and contributing to [Hugging Face Jobs](https://huggingface.co/docs/hub/jobs), [Storage Buckets](https://huggingface.co/docs/hub/storage-buckets), the `huggingface_hub` CLI, and the documentation that people and AI agents use to get things done.
 
 I’m particularly interested in small, task-specific models, and how AI agents can help people build, evaluate and use them. A recurring question in my work is how to tell whether a model is actually useful for a particular task—not just whether it scores well on a benchmark.
 
