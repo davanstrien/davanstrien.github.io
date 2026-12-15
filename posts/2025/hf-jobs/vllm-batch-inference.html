@@ -460,6 +460,19 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Update (December 2026)
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>For newer, ready-to-run batch inference and OCR recipes on Hugging Face Jobs, see <a href="https://huggingface.co/uv-scripts">uv-scripts</a> and the <a href="https://huggingface.co/spaces/uv-scripts/run-on-jobs">Run on Jobs</a> configurator. For adaptive-concurrency runs into Hub datasets or Storage Buckets, see <a href="https://github.com/davanstrien/saturate">saturate</a> and <a href="../../2026/ocr-cost-trend/">OCR with open models got about 5× cheaper in 18 months</a>.</p>
+</div>
+</div>
 <p>Recently, we launched HF Jobs, a new way to run jobs on the Hugging Face platform. This post will show you how to use it to run large language model inference jobs with vLLM and uv Scripts, processing thousands of prompts with models that don’t fit on a single GPU.</p>
 <p>HF Jobs can be a very powerful tool for running a variety of compute jobs but I think it’s particularly useful for running LLMS for batched infernece workloads where it can make a lot of sense to try and bring the data close to the model (to remove the latency of transferring data via an API) and to use trhe powerful auto batching features of vLLM to get the most out of your GPUs.</p>
 <section id="the-challenge" class="level2">
