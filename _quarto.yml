@@ -57,6 +57,7 @@ website:
         href: index.xml
 format:
   html:
+    canonical-url: true
     respect-user-color-scheme: true
     theme:
       light: [cosmo, theme-light.scss]

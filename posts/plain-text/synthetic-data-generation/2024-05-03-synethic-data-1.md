@@ -2,6 +2,7 @@
 description: _This post is part of a series on synthetic data generation techniques. You may also want to check out [Awesome Synthetic (text) datasets](https://github.com/davanstrien/awesome-synthetic-datasets), where I will be collecting these posts._
 categories: [datasets, synthetic-data]
 title: "Synthetic dataset generation techniques\\: generating custom sentence similarity data"
+author: "Daniel van Strien"
 date: "2024-05-23"
 ---
 
