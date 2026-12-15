@@ -3,6 +3,7 @@
 #   agents, computer-vision, data-engineering, datasets, evaluation,
 #   fine-tuning, fineweb, glam, hf-jobs, huggingface, ocr, polars,
 #   structured-extraction, synthetic-data, vllm
+citation: true
 toc: true
 toc-depth: 3
 toc-title: "On this page"

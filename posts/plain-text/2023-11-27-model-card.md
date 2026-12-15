@@ -2,6 +2,7 @@
 description: "What do people talk about in their model cards?"
 categories: [huggingface]
 title: "Extracting Insights from Model Cards Using Open Large Language Models"
+author: "Daniel van Strien"
 date: "2023-11-27"
 ---
 

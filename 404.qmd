@@ -1,6 +1,9 @@
 ---
 title: "Page not found"
 toc: false
+format:
+  html:
+    canonical-url: false
 ---
 
 The page you requested could not be found (it may have moved or been renamed).

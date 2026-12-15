@@ -2,6 +2,7 @@
 description: "How can we train useful machine learning models without writing code?"
 categories: [huggingface, fine-tuning]
 title: "Using Hugging Face AutoTrain to train an image classifier without writing any code."
+author: "Daniel van Strien"
 date: "2023-02-22"
 image: autotrain-image.webp
 ---
