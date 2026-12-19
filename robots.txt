@@ -1,3 +1,12 @@
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
 User-agent: *
 Content-Signal: search=yes, ai-train=yes, ai-input=yes
 Allow: /
